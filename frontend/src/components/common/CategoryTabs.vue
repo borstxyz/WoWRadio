@@ -36,7 +36,7 @@ function iconFor(id: string) {
     <button
       v-if="showAllOption"
       type="button"
-      class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-display uppercase tracking-wider border transition-all cursor-pointer"
+      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs font-display uppercase tracking-wider border transition-colors cursor-pointer"
       :class="
         modelValue === 'all'
           ? 'wow-gold-button font-bold'
@@ -55,7 +55,7 @@ function iconFor(id: string) {
       v-for="cat in categories"
       :key="cat.id"
       type="button"
-      class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-display uppercase tracking-wider border transition-all cursor-pointer"
+      class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs font-display uppercase tracking-wider border transition-colors cursor-pointer"
       :class="
         modelValue === cat.id
           ? 'wow-gold-button font-bold'

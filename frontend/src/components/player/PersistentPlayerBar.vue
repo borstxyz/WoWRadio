@@ -19,7 +19,7 @@ import {
 import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
 import { useContentStore } from '@/stores/content';
-import { formatDuration } from '@/utils/format';
+import { formatDuration, toThumbUrl } from '@/utils/format';
 
 const playerStore = usePlayerStore();
 const favoritesStore = useFavoritesStore();
@@ -61,12 +61,10 @@ function handleQuickStart(): void {
 
 <template>
   <footer
-    class="fixed bottom-0 inset-x-0 z-50 border-t border-wow-border-strong/40 bg-gradient-to-b from-wow-surface-900/95 via-wow-surface-950/98 to-wow-bg backdrop-blur-xl shadow-[0_-12px_40px_rgba(0,0,0,0.8)] transition-colors duration-300"
+    class="fixed bottom-0 inset-x-0 z-50 border-t border-wow-border-strong/65 bg-gradient-to-b from-wow-surface-900 via-wow-surface-950 to-wow-bg shadow-[0_-10px_32px_rgba(0,0,0,0.88)]"
   >
-    <!-- Subtle top metallic highlight line -->
-    <div
-      class="h-[1px] w-full bg-gradient-to-r from-transparent via-wow-accent-light/55 to-transparent"
-    ></div>
+    <!-- Subtle top brass/faction highlight line -->
+    <div class="wow-trim-line"></div>
 
     <!-- Error notice ribbon if YouTube reports a playback issue -->
     <div
@@ -94,9 +92,10 @@ function handleQuickStart(): void {
             class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-lg overflow-hidden border border-wow-border-strong/50 shrink-0 group shadow-lg"
           >
             <img
-              :src="playerStore.currentTrack.locationThumbnail"
+              :src="toThumbUrl(playerStore.currentTrack.locationThumbnail)"
               :alt="playerStore.currentTrack.locationName"
-              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              decoding="async"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
             />
             <div
               v-if="playerStore.isPlaying"
@@ -110,12 +109,12 @@ function handleQuickStart(): void {
 
           <div
             v-else
-            class="w-12 h-12 sm:w-14 sm:h-14 rounded-lg border border-wow-border/35 bg-wow-surface-900 flex items-center justify-center shrink-0"
+            class="w-12 h-12 sm:w-14 sm:h-14 rounded-lg border border-wow-border/40 bg-gradient-to-b from-wow-surface-850/90 to-wow-surface-950 p-1 flex items-center justify-center shrink-0 shadow-lg"
           >
             <img
-              src="/artwork/elwynn-forest.jpg"
-              alt="Azeroth"
-              class="w-full h-full object-cover rounded-lg opacity-55"
+              src="/branding/wowradio-mark.png"
+              alt="WoWRadio"
+              class="w-full h-full object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)]"
             />
           </div>
 
@@ -260,20 +259,20 @@ function handleQuickStart(): void {
 
         <!-- Right: Volume & Official YouTube Stream Viewer Toggle -->
         <div class="hidden md:flex items-center justify-end gap-3">
-          <button
-            type="button"
-            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs border transition-all cursor-pointer"
-            :class="
-              playerStore.showYouTubePanel
-                ? 'border-wow-accent-mid/80 bg-wow-accent/18 text-wow-text-bright'
-                : 'border-wow-border/30 bg-black/30 text-wow-text-muted hover:text-wow-accent-light hover:border-wow-border/60'
-            "
-            title="Show or hide official YouTube video player"
-            @click="playerStore.toggleYouTubePanel()"
-          >
-            <Youtube class="w-4 h-4 text-red-500" />
-            <span class="font-display tracking-wide">Video</span>
-          </button>
+            <button
+              type="button"
+              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs border transition-colors cursor-pointer"
+              :class="
+                playerStore.showYouTubePanel
+                  ? 'border-wow-accent-mid bg-wow-accent/20 text-wow-accent-bright'
+                  : 'border-wow-border/45 bg-black/45 text-wow-text-soft hover:text-wow-accent-light hover:border-wow-border-strong'
+              "
+              title="Show or hide official YouTube video player"
+              @click="playerStore.toggleYouTubePanel()"
+            >
+              <Youtube class="w-4 h-4 text-wow-accent" />
+              <span class="font-display tracking-wide">Video</span>
+            </button>
 
           <div class="flex items-center gap-2 w-32">
             <button

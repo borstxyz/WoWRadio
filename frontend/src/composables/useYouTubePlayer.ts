@@ -21,6 +21,7 @@ interface YTNamespace {
   Player: new (
     elementId: string | HTMLElement,
     options: {
+      host?: string;
       width?: string | number;
       height?: string | number;
       videoId?: string;
@@ -82,12 +83,19 @@ export function loadYouTubeIframeAPI(): Promise<YTNamespace> {
       const tag = document.createElement('script');
       tag.src = 'https://www.youtube.com/iframe_api';
       tag.async = true;
-      tag.onerror = () => reject(new Error('Unable to load official YouTube IFrame API script.'));
+      tag.onerror = () => {
+        apiPromise = null;
+        reject(new Error('Unable to load official YouTube IFrame API script.'));
+      };
       document.head.appendChild(tag);
     }
   });
 
   return apiPromise;
+}
+
+export function getYouTubePosterUrl(youtubeId: string): string {
+  return `https://i.ytimg.com/vi/${encodeURIComponent(youtubeId)}/hqdefault.jpg`;
 }
 
 export function mapYouTubeErrorCode(code: number): string {

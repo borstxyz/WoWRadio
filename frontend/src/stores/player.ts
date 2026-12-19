@@ -14,6 +14,7 @@ export const usePlayerStore = defineStore('player', () => {
   const isPlaying = ref(false);
   const isBuffering = ref(false);
   const isPlayerReady = ref(false);
+  const shouldMountPlayer = ref(false);
   const showYouTubePanel = ref(false);
   const errorMessage = ref<string | null>(null);
 
@@ -26,6 +27,7 @@ export const usePlayerStore = defineStore('player', () => {
   const repeatMode = useLocalStorage<RepeatMode>('wowradio:repeat', 'all');
 
   let ytPlayer: YTPlayerInstance | null = null;
+  let loadedYoutubeId: string | null = null;
   let pendingPlayYoutubeId: string | null = null;
 
   const hasTrack = computed(() => currentTrack.value !== null);
@@ -35,6 +37,12 @@ export const usePlayerStore = defineStore('player', () => {
     return Math.min(100, Math.max(0, (currentTime.value / total) * 100));
   });
 
+  function ensurePlayerRequested(): void {
+    if (!shouldMountPlayer.value) {
+      shouldMountPlayer.value = true;
+    }
+  }
+
   function attachPlayer(instance: YTPlayerInstance): void {
     ytPlayer = instance;
     isPlayerReady.value = true;
@@ -43,12 +51,17 @@ export const usePlayerStore = defineStore('player', () => {
     if (pendingPlayYoutubeId) {
       const id = pendingPlayYoutubeId;
       pendingPlayYoutubeId = null;
+      loadedYoutubeId = id;
       ytPlayer.loadVideoById(id, 0);
+    } else if (currentTrack.value && loadedYoutubeId !== currentTrack.value.youtubeId) {
+      loadedYoutubeId = currentTrack.value.youtubeId;
+      ytPlayer.cueVideoById(currentTrack.value.youtubeId, 0);
     }
   }
 
   function detachPlayer(): void {
     ytPlayer = null;
+    loadedYoutubeId = null;
     isPlayerReady.value = false;
   }
 
@@ -63,10 +76,11 @@ export const usePlayerStore = defineStore('player', () => {
   }
 
   /**
-   * Explicit user-initiated track playback (complies with browser autoplay rules)
+   * Explicit user-initiated track playback (lazy-loads YouTube IFrame API on first play)
    */
   function playTrack(track: EnrichedTrack, trackQueue?: EnrichedTrack[]): void {
     errorMessage.value = null;
+    ensurePlayerRequested();
 
     if (trackQueue && trackQueue.length > 0) {
       queue.value = [...trackQueue];
@@ -88,7 +102,13 @@ export const usePlayerStore = defineStore('player', () => {
 
     if (ytPlayer && isPlayerReady.value) {
       applyVolumeToPlayer();
-      ytPlayer.loadVideoById(track.youtubeId, 0);
+      if (loadedYoutubeId === track.youtubeId) {
+        ytPlayer.seekTo(0, true);
+        ytPlayer.playVideo();
+      } else {
+        loadedYoutubeId = track.youtubeId;
+        ytPlayer.loadVideoById(track.youtubeId, 0);
+      }
     } else {
       pendingPlayYoutubeId = track.youtubeId;
     }
@@ -97,6 +117,7 @@ export const usePlayerStore = defineStore('player', () => {
   function togglePlay(): void {
     if (!currentTrack.value) return;
     errorMessage.value = null;
+    ensurePlayerRequested();
 
     if (!ytPlayer || !isPlayerReady.value) {
       pendingPlayYoutubeId = currentTrack.value.youtubeId;
@@ -186,6 +207,7 @@ export const usePlayerStore = defineStore('player', () => {
   }
 
   function toggleYouTubePanel(): void {
+    ensurePlayerRequested();
     showYouTubePanel.value = !showYouTubePanel.value;
   }
 
@@ -238,6 +260,7 @@ export const usePlayerStore = defineStore('player', () => {
     isPlaying,
     isBuffering,
     isPlayerReady,
+    shouldMountPlayer,
     showYouTubePanel,
     errorMessage,
     currentTime,

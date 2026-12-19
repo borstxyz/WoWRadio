@@ -6,6 +6,7 @@ import type { Location } from '@/types';
 import { useContentStore } from '@/stores/content';
 import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
+import { toThumbUrl } from '@/utils/format';
 import ExpansionBadge from './ExpansionBadge.vue';
 
 const props = defineProps<{
@@ -52,27 +53,27 @@ function handleToggleFavorite(e: MouseEvent): void {
 <template>
   <RouterLink
     :to="`/location/${location.slug}`"
-    class="group wow-parchment-card rounded-2xl overflow-hidden flex flex-col hover:-translate-y-1"
+    class="group wow-parchment-card rounded-lg overflow-hidden flex flex-col hover:-translate-y-0.5"
   >
     <!-- Artwork Frame -->
-    <div class="relative aspect-[16/10] overflow-hidden bg-black">
+    <div class="relative aspect-[16/10] overflow-hidden bg-black border-b border-wow-border/35">
       <img
-        :src="location.artwork"
+        :src="toThumbUrl(location.thumbnail)"
         :alt="location.name"
-        :style="location.artworkFilter ? { filter: location.artworkFilter } : undefined"
         loading="lazy"
-        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-108"
+        decoding="async"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
       />
       <div
         class="absolute inset-0 bg-gradient-to-t from-wow-surface-950 via-wow-surface-950/25 to-transparent"
       ></div>
 
       <!-- Top Row Badges -->
-      <div class="absolute top-3 inset-x-3 flex items-center justify-between gap-2">
+      <div class="absolute top-2.5 inset-x-2.5 flex items-center justify-between gap-2">
         <ExpansionBadge :expansion-id="location.expansionId" compact />
         <button
           type="button"
-          class="w-8 h-8 rounded-full bg-black/55 backdrop-blur-md border border-wow-border-strong/35 flex items-center justify-center transition-all cursor-pointer"
+          class="w-8 h-8 rounded-md bg-black/75 border border-wow-border/55 flex items-center justify-center transition-colors cursor-pointer"
           :class="
             isFavorite
               ? 'text-rose-500 border-rose-500/60'
@@ -88,7 +89,7 @@ function handleToggleFavorite(e: MouseEvent): void {
       <!-- Bottom Quick-Play Overlay -->
       <div class="absolute bottom-3 inset-x-3 flex items-end justify-between gap-2">
         <span
-          class="px-2.5 py-0.5 rounded-md text-[10px] font-display uppercase tracking-widest bg-black/65 border border-wow-border/35 text-wow-text backdrop-blur-sm"
+          class="px-2 py-0.5 rounded text-[10px] font-display uppercase tracking-widest bg-black/80 border border-wow-border/45 text-wow-text"
         >
           {{ categoryName }}
         </span>

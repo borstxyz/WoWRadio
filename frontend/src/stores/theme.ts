@@ -1,9 +1,8 @@
 import { defineStore } from 'pinia';
-import { computed, ref, watch } from 'vue';
+import { computed, watch } from 'vue';
 import { useLocalStorage } from '@vueuse/core';
-import type { ExpansionId } from '@/types';
 
-export type ThemeId = ExpansionId;
+export type ThemeId = 'classic' | 'alliance' | 'horde';
 
 export interface ThemePresetMeta {
   id: ThemeId;
@@ -11,69 +10,51 @@ export interface ThemePresetMeta {
   shortName: string;
   era: string;
   description: string;
-  icon: 'shield' | 'flame' | 'snowflake';
-  swatches: [string, string, string]; // [surface, border, accent]
+  icon: 'crown' | 'shield' | 'flame';
+  swatches: [string, string, string]; // [surface, border/faction, gold accent]
 }
 
 export const THEME_PRESETS: ThemePresetMeta[] = [
   {
-    id: 'classic',
-    name: 'WoW Classic',
-    shortName: 'Classic',
-    era: '2004 • Hearth & Bronze',
-    description: 'Warm burnished gold, antique bronze borders, and dark carved stone.',
-    icon: 'shield',
-    swatches: ['#181410', '#b48a44', '#f0cf80'],
-  },
-  {
-    id: 'tbc',
-    name: 'The Burning Crusade',
-    shortName: 'Burning Crusade',
-    era: '2007 • Dark Portal Fel',
-    description: 'Obsidian Outland basalt, glowing Fel emerald energy, and subtle Nether hues.',
+    id: 'horde',
+    name: 'Horde Crimson',
+    shortName: 'Horde',
+    era: 'Orgrimmar • Iron & Blood',
+    description: 'Warm forged iron and gold edged with the crimson banner of the Horde.',
     icon: 'flame',
-    swatches: ['#0d1713', '#2f8f69', '#5df2a8'],
+    swatches: ['#211513', '#a62620', '#ffca4f'],
   },
   {
-    id: 'wotlk',
-    name: 'Wrath of the Lich King',
-    shortName: 'Lich King',
-    era: '2008 • Frostmourne Ice',
-    description: 'Glacial saronite steel, Icecrown midnight stone, and arctic runic cyan.',
-    icon: 'snowflake',
-    swatches: ['#0c1420', '#3f78b0', '#7cc8fa'],
+    id: 'classic',
+    name: 'Classic Gold & Iron',
+    shortName: 'Classic',
+    era: '2004 • Hearth & Brass',
+    description: 'Authentic WoW Classic iron frames, aged bronze trim, and Blizzard Quest Gold.',
+    icon: 'crown',
+    swatches: ['#1c1611', '#8c6b32', '#f8b700'],
+  },
+  {
+    id: 'alliance',
+    name: 'Alliance Royal',
+    shortName: 'Alliance',
+    era: 'Stormwind • Blue & Gold',
+    description: 'Classic brass and gold paired with deep Stormwind slate and royal blue trim.',
+    icon: 'shield',
+    swatches: ['#161c28', '#2b62b3', '#ffd35c'],
   },
 ];
 
 export const useThemeStore = defineStore('theme', () => {
-  // Default remains Classic (warm bronze/gold) in manual mode
-  const selectedTheme = useLocalStorage<ThemeId>('wowradio:theme', 'classic');
-  const autoSyncExpansion = useLocalStorage<boolean>('wowradio:theme-auto-sync', false);
-  const contextExpansion = ref<ExpansionId>('classic');
+  const selectedTheme = useLocalStorage<ThemeId>('wowradio:classic-accent', 'horde');
 
-  const activeTheme = computed<ThemeId>(() =>
-    autoSyncExpansion.value ? contextExpansion.value : selectedTheme.value,
-  );
+  const activeTheme = computed<ThemeId>(() => selectedTheme.value);
 
   const activePreset = computed<ThemePresetMeta>(
     () => THEME_PRESETS.find((t) => t.id === activeTheme.value) ?? THEME_PRESETS[0],
   );
 
   function setTheme(theme: ThemeId): void {
-    autoSyncExpansion.value = false;
     selectedTheme.value = theme;
-  }
-
-  function setAutoSync(enabled: boolean): void {
-    autoSyncExpansion.value = enabled;
-  }
-
-  function toggleAutoSync(): void {
-    autoSyncExpansion.value = !autoSyncExpansion.value;
-  }
-
-  function setContextExpansion(expansion: ExpansionId): void {
-    contextExpansion.value = expansion;
   }
 
   function applyThemeToDocument(theme: ThemeId): void {
@@ -92,14 +73,9 @@ export const useThemeStore = defineStore('theme', () => {
 
   return {
     selectedTheme,
-    autoSyncExpansion,
-    contextExpansion,
     activeTheme,
     activePreset,
     presets: THEME_PRESETS,
     setTheme,
-    setAutoSync,
-    toggleAutoSync,
-    setContextExpansion,
   };
 });

@@ -5,7 +5,7 @@ import { Heart, Pause, Play, Sparkles } from 'lucide-vue-next';
 import type { EnrichedTrack } from '@/types';
 import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
-import { formatDuration } from '@/utils/format';
+import { formatDuration, toThumbUrl } from '@/utils/format';
 
 const props = withDefaults(
   defineProps<{
@@ -37,11 +37,11 @@ function handlePlay(): void {
 
 <template>
   <div
-    class="group flex items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 rounded-xl border transition-all duration-200 cursor-pointer"
+    class="group flex items-center gap-3 px-3 py-2.5 rounded-md border transition-colors duration-150 cursor-pointer"
     :class="
       isCurrent
-        ? 'bg-gradient-to-r from-wow-accent/18 via-wow-surface-800/90 to-wow-surface-900/90 border-wow-accent-mid/60 shadow-[0_0_24px_var(--wow-glow-soft)]'
-        : 'bg-wow-surface-900/75 hover:bg-wow-surface-850/90 border-wow-border/20 hover:border-wow-accent/45'
+        ? 'bg-gradient-to-r from-wow-accent/18 via-wow-surface-850 to-wow-surface-900 border-wow-accent-mid/80 shadow-[inset_0_1px_0_var(--wow-inset-light)]'
+        : 'bg-black/35 hover:bg-wow-surface-850 border-wow-border/25 hover:border-wow-border-strong/70'
     "
     @click="handlePlay"
   >
@@ -64,9 +64,11 @@ function handlePlay(): void {
     <!-- Optional location thumbnail -->
     <img
       v-if="showLocation"
-      :src="track.locationThumbnail"
+      :src="toThumbUrl(track.locationThumbnail)"
       :alt="track.locationName"
-      class="w-10 h-10 rounded-lg object-cover border border-wow-border/35 shrink-0 hidden sm:block"
+      loading="lazy"
+      decoding="async"
+      class="w-10 h-10 rounded-md object-cover border border-wow-border/45 shrink-0 hidden sm:block"
     />
 
     <!-- Track Title & Subtitle -->

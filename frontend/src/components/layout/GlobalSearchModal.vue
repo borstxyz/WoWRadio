@@ -5,6 +5,7 @@ import { useDebounceFn } from '@vueuse/core';
 import { MapPin, Music, Play, Search, X } from 'lucide-vue-next';
 import { apiClient } from '@/api/client';
 import { usePlayerStore } from '@/stores/player';
+import { toThumbUrl } from '@/utils/format';
 import type { EnrichedTrack, SearchResults } from '@/types';
 import ExpansionBadge from '@/components/common/ExpansionBadge.vue';
 
@@ -72,10 +73,10 @@ function playSearchedTrack(track: EnrichedTrack): void {
     <Transition name="page-fade">
       <div
         v-if="open"
-        class="fixed inset-0 z-[70] bg-black/75 backdrop-blur-md flex items-start justify-center pt-16 sm:pt-24 px-4"
+        class="fixed inset-0 z-[70] bg-black/80 flex items-start justify-center pt-16 sm:pt-24 px-4"
         @click.self="emit('close')"
       >
-        <div class="wow-panel rounded-2xl w-full max-w-2xl overflow-hidden shadow-2xl">
+        <div class="wow-classic-frame rounded-lg w-full max-w-2xl overflow-hidden shadow-2xl">
           <!-- Search Header -->
           <div class="flex items-center gap-3 px-4 py-3.5 border-b border-wow-border/30">
             <Search class="w-5 h-5 text-wow-accent shrink-0" />
@@ -98,7 +99,12 @@ function playSearchedTrack(track: EnrichedTrack): void {
 
           <!-- Results -->
           <div class="max-h-[65vh] overflow-y-auto p-4 space-y-5">
-            <div v-if="!query.trim()" class="py-8 text-center">
+            <div v-if="!query.trim()" class="py-7 text-center">
+              <img
+                src="/branding/wowradio-mark.png"
+                alt="WoWRadio"
+                class="w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-3.5 object-contain drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]"
+              />
               <p class="font-display text-sm text-wow-accent tracking-wide">
                 Explore the Archives of Classic, TBC & Wrath of the Lich King
               </p>
@@ -139,9 +145,11 @@ function playSearchedTrack(track: EnrichedTrack): void {
                     @click="goToLocation(loc.slug)"
                   >
                     <img
-                      :src="loc.thumbnail"
+                      :src="toThumbUrl(loc.thumbnail)"
                       :alt="loc.name"
-                      class="w-11 h-11 rounded-lg object-cover border border-wow-border/35 shrink-0"
+                      loading="lazy"
+                      decoding="async"
+                      class="w-11 h-11 rounded-md object-cover border border-wow-border/45 shrink-0"
                     />
                     <div class="min-w-0">
                       <p class="font-display text-sm text-wow-text-heading truncate">{{ loc.name }}</p>

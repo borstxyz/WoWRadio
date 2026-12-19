@@ -7,7 +7,6 @@ import {
   Layers,
   Map,
   Menu,
-  Radio,
   Search,
   Skull,
   Swords,
@@ -41,51 +40,59 @@ function isActive(link: { to: string; exact: boolean }): boolean {
 
 <template>
   <header
-    class="sticky top-0 z-40 border-b border-wow-border-strong/30 bg-gradient-to-b from-wow-bg/95 via-wow-surface-950/90 to-wow-surface-950/75 backdrop-blur-xl transition-colors duration-300"
+    class="sticky top-0 z-40 bg-gradient-to-b from-wow-surface-900 via-wow-surface-950 to-wow-bg border-b border-wow-border-strong/55 shadow-[0_6px_24px_rgba(0,0,0,0.75)]"
   >
     <div class="max-w-[1600px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3 sm:gap-4">
       <!-- Brand Emblem -->
-      <RouterLink to="/" class="flex items-center gap-3 group shrink-0">
-        <div
-          class="w-10 h-10 rounded-xl bg-gradient-to-br from-wow-accent-mid via-wow-accent-dark to-wow-border-dim p-[1.5px] shadow-[0_0_20px_var(--wow-glow)] group-hover:shadow-[0_0_26px_var(--wow-glow-strong)] transition-all duration-300"
-        >
-          <div
-            class="w-full h-full rounded-[10px] bg-gradient-to-b from-wow-surface-850 to-wow-surface-950 flex items-center justify-center"
-          >
-            <Radio class="w-5 h-5 text-wow-accent-light" />
-          </div>
-        </div>
+      <RouterLink
+        to="/"
+        aria-label="WoWRadio — Azeroth Ambient Portal"
+        class="flex items-center gap-2.5 sm:gap-3 group shrink-0"
+      >
+        <img
+          src="/branding/wowradio-mark.png"
+          alt="WoWRadio"
+          class="h-11 w-11 sm:h-12 sm:w-12 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)] group-hover:drop-shadow-[0_0_16px_var(--wow-glow-strong)] group-hover:scale-105 transition-all duration-300"
+        />
         <div class="leading-tight">
           <span class="block font-ornate text-base sm:text-lg tracking-wider wow-text-gold font-bold">
             WoWRadio
           </span>
-          <span class="hidden sm:block text-[10px] font-display uppercase tracking-[0.22em] text-wow-text-dim">
+          <span class="hidden sm:block text-[11px] font-sans font-medium tracking-wide text-wow-text-soft">
             Azeroth Ambient Portal
           </span>
         </div>
       </RouterLink>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden lg:flex items-center gap-1">
+      <nav class="hidden lg:flex items-center gap-1.5">
         <RouterLink
           v-for="link in navLinks"
           :key="link.to"
           :to="link.to"
-          class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-xl font-display text-xs uppercase tracking-wider transition-all"
+          class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-md font-sans text-[13px] font-semibold tracking-wide transition-colors"
           :class="
             isActive(link)
-              ? 'text-wow-text-bright bg-wow-accent/16 border border-wow-accent-mid/50 shadow-[inset_0_1px_0_var(--wow-inset-light)]'
-              : 'text-wow-text-soft hover:text-wow-text-bright hover:bg-white/5 border border-transparent'
+              ? 'text-wow-accent-bright bg-wow-accent/18 border border-wow-accent-mid/75 shadow-[inset_0_1px_0_var(--wow-inset-light)]'
+              : 'text-wow-text-heading/90 hover:text-white hover:bg-white/8 border border-transparent'
           "
         >
-          <component :is="link.icon" class="w-3.5 h-3.5 text-wow-accent" />
+          <component
+            :is="link.icon"
+            class="w-4 h-4 shrink-0"
+            :class="isActive(link) ? 'text-wow-accent-mid' : 'text-wow-accent/90'"
+          />
           <span>{{ link.label }}</span>
           <span
             v-if="link.to === '/favorites' && favoritesStore.totalFavoritesCount > 0"
-            class="ml-0.5 px-1.5 py-0.2 rounded-full text-[10px] font-sans bg-wow-accent/25 text-wow-accent-bright"
+            class="ml-0.5 px-1.5 py-0.5 rounded text-[10px] font-bold leading-none bg-wow-accent/30 text-wow-accent-bright border border-wow-accent-mid/40"
           >
             {{ favoritesStore.totalFavoritesCount }}
           </span>
+          <span
+            v-if="isActive(link)"
+            class="absolute inset-x-2 -bottom-[1px] h-[2px] rounded-full bg-wow-accent-mid"
+          ></span>
         </RouterLink>
       </nav>
 
@@ -95,13 +102,13 @@ function isActive(link: { to: string; exact: boolean }): boolean {
 
         <button
           type="button"
-          class="inline-flex items-center gap-2 px-2.5 sm:px-3 py-2 rounded-xl wow-stone-button text-xs cursor-pointer"
+          class="inline-flex items-center gap-2 px-3 py-2 rounded-md wow-stone-button text-[13px] font-sans font-medium cursor-pointer"
           @click="$emit('openSearch')"
         >
-          <Search class="w-3.5 h-3.5 text-wow-accent" />
-          <span class="hidden md:inline text-wow-text-soft">Search Azeroth...</span>
+          <Search class="w-4 h-4 text-wow-accent" />
+          <span class="hidden md:inline text-wow-text-heading">Search...</span>
           <kbd
-            class="hidden xl:inline-block px-1.5 py-0.5 text-[10px] font-mono rounded bg-black/50 border border-wow-border/30 text-wow-text-dim"
+            class="hidden xl:inline-block px-1.5 py-0.5 text-[10px] font-mono rounded bg-black/55 border border-wow-border/45 text-wow-text-soft"
           >
             Ctrl K
           </kbd>
@@ -109,7 +116,7 @@ function isActive(link: { to: string; exact: boolean }): boolean {
 
         <button
           type="button"
-          class="lg:hidden p-2 rounded-xl wow-stone-button text-wow-accent-light cursor-pointer"
+          class="lg:hidden p-2 rounded-md wow-stone-button text-wow-accent-light cursor-pointer"
           :aria-label="mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'"
           @click="mobileMenuOpen = !mobileMenuOpen"
         >
@@ -119,20 +126,23 @@ function isActive(link: { to: string; exact: boolean }): boolean {
       </div>
     </div>
 
+    <!-- Subtle heraldic trim bar -->
+    <div class="wow-trim-line"></div>
+
     <!-- Mobile Navigation Drawer -->
     <div
       v-if="mobileMenuOpen"
-      class="lg:hidden border-t border-wow-border-strong/25 bg-wow-surface-950/98 backdrop-blur-xl px-4 py-3 space-y-1"
+      class="lg:hidden border-t border-wow-border/35 bg-wow-surface-950 px-4 py-3 space-y-1"
     >
       <RouterLink
         v-for="link in navLinks"
         :key="link.to"
         :to="link.to"
-        class="flex items-center justify-between px-3.5 py-2.5 rounded-xl font-display text-xs uppercase tracking-wider transition-colors"
+        class="flex items-center justify-between px-3.5 py-2.5 rounded-md font-sans text-sm font-semibold tracking-wide transition-colors"
         :class="
           isActive(link)
-            ? 'text-wow-text-bright bg-wow-accent/18 border border-wow-accent-mid/45'
-            : 'text-wow-text-soft hover:text-wow-text-bright hover:bg-white/5'
+            ? 'text-wow-accent-bright bg-wow-accent/18 border border-wow-accent-mid/65'
+            : 'text-wow-text-heading/90 hover:text-white hover:bg-white/8 border border-transparent'
         "
         @click="mobileMenuOpen = false"
       >

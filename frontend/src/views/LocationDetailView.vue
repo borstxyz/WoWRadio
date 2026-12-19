@@ -116,11 +116,12 @@ function openInExploreMode(): void {
 
     <template v-else>
       <!-- Hero Landscape Banner -->
-      <div class="relative overflow-hidden border-b border-wow-border-strong/35">
+      <div class="relative overflow-hidden border-b border-wow-border-strong/50">
         <img
           :src="location.artwork"
           :alt="location.name"
-          :style="location.artworkFilter ? { filter: location.artworkFilter } : undefined"
+          decoding="async"
+          fetchpriority="high"
           class="absolute inset-0 w-full h-full object-cover animate-ken-burns opacity-75"
         />
         <div
@@ -128,11 +129,15 @@ function openInExploreMode(): void {
           :style="{
             background: `
               radial-gradient(ellipse at 50% 25%, ${location.theme.glow}, transparent 68%),
-              linear-gradient(180deg, rgba(10,9,7,0.45) 0%, ${location.theme.vignette} 80%, var(--wow-bg) 100%)
+              linear-gradient(180deg, rgba(12,10,8,0.45) 0%, ${location.theme.vignette} 80%, var(--wow-bg) 100%)
             `,
           }"
         ></div>
-        <ParticleCanvas :preset="location.particlePreset" :id="`loc-hero-${location.slug}`" />
+        <ParticleCanvas
+          v-if="exploreStore.particlesEnabled"
+          :preset="location.particlePreset"
+          :id="`loc-hero-${location.slug}`"
+        />
 
         <div class="relative z-10 max-w-[1600px] mx-auto px-4 sm:px-6 py-12 sm:py-18">
           <div class="flex flex-wrap items-center gap-2.5 mb-3">
@@ -216,7 +221,7 @@ function openInExploreMode(): void {
 
       <!-- Tracks & Category Explorer -->
       <div class="max-w-[1600px] mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-12">
-        <div class="wow-panel rounded-2xl p-5 sm:p-7">
+        <div class="wow-classic-frame rounded-lg p-5 sm:p-7">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
             <div>
               <div class="flex items-center gap-2 text-wow-accent-light">

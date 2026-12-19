@@ -13,6 +13,7 @@ import {
   Pause,
   Play,
   Sparkles,
+  Youtube,
 } from 'lucide-vue-next';
 import { useContentStore } from '@/stores/content';
 import { useExploreStore } from '@/stores/explore';
@@ -134,13 +135,13 @@ function syncToNowPlaying(): void {
       v-else-if="activeLocation"
       class="relative z-10 flex-1 flex flex-col justify-between max-w-[1600px] w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-8 gap-6"
     >
-      <!-- Top Utility Strip: Atmosphere Status + Cinema Mode Toggle -->
-      <div class="flex flex-wrap items-center justify-between gap-3">
+      <!-- Top Utility Strip: Atmosphere Status + FX & Scenic Toggles -->
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
         <div
-          class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full wow-panel-glass text-xs"
+          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md wow-panel text-xs"
         >
-          <Sparkles class="w-3.5 h-3.5 text-wow-accent-light" />
-          <span class="font-display uppercase tracking-[0.18em] text-wow-accent-light">
+          <Sparkles class="w-3.5 h-3.5 text-wow-accent" />
+          <span class="font-display uppercase tracking-[0.16em] text-wow-accent-light">
             Explore Mode
           </span>
           <span class="text-wow-text-faint">|</span>
@@ -154,7 +155,7 @@ function syncToNowPlaying(): void {
               playerStore.currentTrack.locationSlug !== activeLocation.slug
             "
             type="button"
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full wow-panel-glass text-xs text-wow-accent-light hover:border-wow-accent-light/70 transition-all cursor-pointer"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md wow-stone-button text-xs text-wow-accent-light cursor-pointer"
             @click="syncToNowPlaying"
           >
             <Music class="w-3.5 h-3.5" />
@@ -164,7 +165,20 @@ function syncToNowPlaying(): void {
 
           <button
             type="button"
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full wow-panel-glass text-xs text-wow-text-soft hover:text-wow-text-bright hover:border-wow-accent-light/60 transition-all cursor-pointer"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md wow-stone-button text-xs cursor-pointer"
+            :class="exploreStore.particlesEnabled ? 'text-wow-accent-light' : 'text-wow-text-dim'"
+            :title="exploreStore.particlesEnabled ? 'Disable ambient particles for max FPS' : 'Enable ambient particles'"
+            @click="exploreStore.toggleParticles()"
+          >
+            <Sparkles class="w-3.5 h-3.5" />
+            <span class="hidden sm:inline">
+              {{ exploreStore.particlesEnabled ? 'FX On' : 'FX Off' }}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md wow-stone-button text-xs text-wow-text-soft hover:text-wow-text-bright cursor-pointer"
             :title="exploreStore.zenMode ? 'Show interface overlays' : 'Hide overlays for pure landscape immersion'"
             @click="exploreStore.toggleZenMode()"
           >
@@ -190,7 +204,7 @@ function syncToNowPlaying(): void {
               <ExpansionBadge :expansion-id="activeLocation.expansionId" />
               <span
                 v-if="activeCategory"
-                class="px-2.5 py-0.5 rounded-full text-[11px] font-display uppercase tracking-wider border border-wow-border/40 bg-black/45 text-wow-text backdrop-blur-sm"
+                class="px-2 py-0.5 rounded text-[11px] font-display uppercase tracking-wider border border-wow-border/50 bg-black/75 text-wow-text"
               >
                 {{ activeCategory.name }}
               </span>
@@ -227,14 +241,14 @@ function syncToNowPlaying(): void {
             </p>
 
             <!-- Primary Action Controls -->
-            <div class="flex flex-wrap items-center gap-3 pt-1">
+            <div class="flex flex-wrap items-center gap-2.5 pt-1">
               <button
                 type="button"
-                class="inline-flex items-center gap-3 px-7 py-3.5 rounded-2xl wow-gold-button font-display text-sm uppercase tracking-[0.16em] font-bold cursor-pointer"
+                class="inline-flex items-center gap-2.5 px-6 py-3 rounded-md wow-gold-button font-display text-sm uppercase tracking-[0.14em] font-bold cursor-pointer"
                 @click="handleHeroPlay"
               >
-                <Pause v-if="isCurrentLocationPlaying" class="w-5 h-5 fill-current" />
-                <Play v-else class="w-5 h-5 fill-current ml-0.5" />
+                <Pause v-if="isCurrentLocationPlaying" class="w-4 h-4 fill-current" />
+                <Play v-else class="w-4 h-4 fill-current ml-0.5" />
                 <span>
                   {{ isCurrentLocationPlaying ? 'Pause Ambience' : `Listen to ${activeLocation.name}` }}
                 </span>
@@ -242,7 +256,17 @@ function syncToNowPlaying(): void {
 
               <button
                 type="button"
-                class="inline-flex items-center gap-2 px-4 py-3.5 rounded-2xl wow-stone-button text-xs font-display uppercase tracking-wider cursor-pointer"
+                class="inline-flex items-center gap-2 px-3.5 py-3 rounded-md wow-stone-button text-xs font-display uppercase tracking-wider cursor-pointer"
+                :class="playerStore.showYouTubePanel ? 'border-wow-accent-mid text-wow-accent-bright' : ''"
+                @click="playerStore.toggleYouTubePanel()"
+              >
+                <Youtube class="w-4 h-4 text-wow-accent" />
+                <span>Video</span>
+              </button>
+
+              <button
+                type="button"
+                class="inline-flex items-center gap-2 px-3.5 py-3 rounded-md wow-stone-button text-xs font-display uppercase tracking-wider cursor-pointer"
                 :class="isFavoriteLocation ? 'border-rose-500/70 text-rose-200' : ''"
                 @click="favoritesStore.toggleLocationFavorite(activeLocation.slug)"
               >
@@ -252,10 +276,10 @@ function syncToNowPlaying(): void {
 
               <RouterLink
                 :to="`/location/${activeLocation.slug}`"
-                class="inline-flex items-center gap-2 px-4 py-3.5 rounded-2xl wow-stone-button text-xs font-display uppercase tracking-wider"
+                class="inline-flex items-center gap-2 px-3.5 py-3 rounded-md wow-stone-button text-xs font-display uppercase tracking-wider"
               >
                 <Compass class="w-4 h-4 text-wow-accent" />
-                <span>Zone Details</span>
+                <span>Details</span>
                 <ArrowRight class="w-3.5 h-3.5" />
               </RouterLink>
 
@@ -263,7 +287,7 @@ function syncToNowPlaying(): void {
               <div class="inline-flex items-center gap-1.5 ml-auto sm:ml-1">
                 <button
                   type="button"
-                  class="p-3 rounded-xl wow-stone-button text-wow-accent-light cursor-pointer"
+                  class="p-2.5 rounded-md wow-stone-button text-wow-accent-light cursor-pointer"
                   title="Previous featured realm"
                   @click="stepLocation(-1)"
                 >
@@ -271,7 +295,7 @@ function syncToNowPlaying(): void {
                 </button>
                 <button
                   type="button"
-                  class="p-3 rounded-xl wow-stone-button text-wow-accent-light cursor-pointer"
+                  class="p-2.5 rounded-md wow-stone-button text-wow-accent-light cursor-pointer"
                   title="Next featured realm"
                   @click="stepLocation(1)"
                 >
@@ -281,27 +305,27 @@ function syncToNowPlaying(): void {
             </div>
           </div>
 
-          <!-- Right Column: Curated Soundscapes for Selected Zone -->
+          <!-- Right Column: Curated Soundscapes (Quest Log Panel) -->
           <div class="lg:col-span-5">
-            <div class="wow-panel-glass rounded-2xl p-4 sm:p-5">
-              <div class="flex items-center justify-between gap-2 mb-3.5">
+            <div class="wow-classic-frame rounded-lg p-4">
+              <div class="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-wow-border/35">
                 <div>
-                  <h2 class="font-display text-sm uppercase tracking-[0.18em] text-wow-accent-light">
+                  <h2 class="font-display text-sm uppercase tracking-[0.16em] text-wow-accent-mid">
                     Zone Soundscapes
                   </h2>
                   <p class="text-xs text-wow-text-muted mt-0.5">
-                    Select any track to begin seamless YouTube ambient playback
+                    Select any track to begin ambient playback
                   </p>
                 </div>
                 <span
-                  class="px-2.5 py-1 rounded-lg bg-black/45 border border-wow-border/30 text-[11px] font-mono text-wow-accent"
+                  class="px-2 py-0.5 rounded bg-black/55 border border-wow-border/45 text-[11px] font-mono text-wow-accent-light"
                 >
                   {{ activeLocationTracks.length }}
                   {{ activeLocationTracks.length === 1 ? 'Track' : 'Tracks' }}
                 </span>
               </div>
 
-              <div class="space-y-2 max-h-[290px] overflow-y-auto pr-1">
+              <div class="space-y-1.5 max-h-[280px] overflow-y-auto pr-1">
                 <TrackListItem
                   v-for="track in activeLocationTracks"
                   :key="track.id"
@@ -315,6 +339,11 @@ function syncToNowPlaying(): void {
 
         <!-- Scenic / Zen Mode Minimal Overlay -->
         <div v-else key="zen-overlay" class="my-auto flex flex-col items-center text-center py-12">
+          <img
+            src="/branding/wowradio-mark.png"
+            alt="WoWRadio"
+            class="w-20 h-20 sm:w-24 sm:h-24 mb-5 object-contain opacity-95 drop-shadow-[0_8px_28px_rgba(0,0,0,0.9)]"
+          />
           <p class="font-display text-xs uppercase tracking-[0.3em] text-wow-accent-light/90">
             {{ activeExpansion?.name }}
           </p>

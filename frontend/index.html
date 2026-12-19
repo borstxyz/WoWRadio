@@ -1,19 +1,28 @@
 <!doctype html>
-<html lang="en" class="dark" data-theme="classic">
+<html lang="en" class="dark" data-theme="horde">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/branding/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/branding/apple-touch-icon.png" />
     <title>WoWRadio — World of Warcraft Ambient Experience</title>
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('wowradio:theme');
-          if (saved === 'classic' || saved === 'tbc' || saved === 'wotlk') {
+          var saved = localStorage.getItem('wowradio:classic-accent');
+          if (saved === 'classic' || saved === 'alliance' || saved === 'horde') {
             document.documentElement.setAttribute('data-theme', saved);
+          } else {
+            document.documentElement.setAttribute('data-theme', 'horde');
           }
         } catch (e) {}
       })();
     </script>
+    <link rel="dns-prefetch" href="https://www.youtube-nocookie.com" />
+    <link rel="dns-prefetch" href="https://www.youtube.com" />
+    <link rel="dns-prefetch" href="https://i.ytimg.com" />
+    <link rel="preconnect" href="https://www.youtube-nocookie.com" crossorigin />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

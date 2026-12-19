@@ -4,6 +4,7 @@ import { useRoute, RouterLink } from 'vue-router';
 import { ArrowLeft, Play, Shuffle } from 'lucide-vue-next';
 import { useContentStore } from '@/stores/content';
 import { usePlayerStore } from '@/stores/player';
+import { useExploreStore } from '@/stores/explore';
 import type { CategoryId, ExpansionId } from '@/types';
 import ParticleCanvas from '@/components/explore/ParticleCanvas.vue';
 import CategoryTabs from '@/components/common/CategoryTabs.vue';
@@ -13,6 +14,7 @@ import LoadingRune from '@/components/common/LoadingRune.vue';
 const route = useRoute();
 const contentStore = useContentStore();
 const playerStore = usePlayerStore();
+const exploreStore = useExploreStore();
 
 const selectedCategory = ref<CategoryId | 'all'>('all');
 
@@ -78,15 +80,20 @@ function playExpansionTracks(shuffled = false): void {
         <img
           :src="expansion.bannerArtwork"
           :alt="expansion.name"
-          class="absolute inset-0 w-full h-full object-cover opacity-55"
+          decoding="async"
+          class="absolute inset-0 w-full h-full object-cover opacity-50"
         />
         <div
           class="absolute inset-0"
           :style="{
-            background: `linear-gradient(180deg, rgba(10,9,7,0.45) 0%, ${expansion.theme.vignette} 85%, var(--wow-bg) 100%)`,
+            background: `linear-gradient(180deg, rgba(12,10,8,0.48) 0%, ${expansion.theme.vignette} 85%, var(--wow-bg) 100%)`,
           }"
         ></div>
-        <ParticleCanvas :preset="expansion.particlePreset" :id="`exp-banner-${expansion.id}`" />
+        <ParticleCanvas
+          v-if="exploreStore.particlesEnabled"
+          :preset="expansion.particlePreset"
+          :id="`exp-banner-${expansion.id}`"
+        />
 
         <div class="relative z-10 max-w-[1600px] mx-auto px-4 sm:px-6 py-12 sm:py-16">
           <p

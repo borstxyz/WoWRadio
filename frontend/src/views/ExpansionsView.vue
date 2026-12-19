@@ -1,9 +1,10 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router';
 import { ArrowRight, Flame, MapPin, Music, Play, Shield, Snowflake } from 'lucide-vue-next';
+import { toThumbUrl } from '@/utils/format';
 import { useContentStore } from '@/stores/content';
 import { usePlayerStore } from '@/stores/player';
-import type { Expansion, ExpansionId } from '@/types';
+import type { ExpansionId } from '@/types';
 import LoadingRune from '@/components/common/LoadingRune.vue';
 import ErrorBanner from '@/components/common/ErrorBanner.vue';
 
@@ -29,30 +30,31 @@ function playExpansionRadio(e: MouseEvent, expId: ExpansionId): void {
     playerStore.playTrack(expTracks[0], expTracks);
   }
 }
-
-function expansionBorderAccent(exp: Expansion) {
-  return {
-    borderColor: `${exp.theme.primary}66`,
-    boxShadow: `0 20px 50px rgba(0, 0, 0, 0.7), 0 0 36px ${exp.theme.glow}`,
-  };
-}
 </script>
 
 <template>
   <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-8 sm:py-12 pb-36">
     <!-- Header -->
-    <div class="max-w-3xl mb-10">
-      <p class="font-display text-xs uppercase tracking-[0.26em] text-wow-accent">
-        Three Iconic Eras of Azeroth
-      </p>
-      <h1 class="mt-2 font-ornate text-3xl sm:text-5xl wow-text-gold font-bold">
-        Expansions
-      </h1>
-      <p class="mt-3 font-lore text-lg text-wow-text-soft leading-relaxed">
-        Step through the portals of Classic Azeroth, shattered Outland, and the frozen reaches of
-        Northrend. Each expansion carries its own painterly atmosphere, zones, cities, dungeons,
-        and legendary raid scores.
-      </p>
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-10">
+      <div class="max-w-3xl">
+        <p class="font-display text-xs uppercase tracking-[0.26em] text-wow-accent">
+          Three Iconic Eras of Azeroth
+        </p>
+        <h1 class="mt-2 font-ornate text-3xl sm:text-5xl wow-text-gold font-bold">
+          Expansions
+        </h1>
+        <p class="mt-3 font-lore text-lg text-wow-text-soft leading-relaxed">
+          Step through the portals of Classic Azeroth, shattered Outland, and the frozen reaches of
+          Northrend. Each expansion carries its own painterly atmosphere, zones, cities, dungeons,
+          and legendary raid scores.
+        </p>
+      </div>
+
+      <img
+        src="/branding/wowradio-mark.png"
+        alt="WoWRadio"
+        class="hidden lg:block w-24 h-24 xl:w-28 xl:h-28 shrink-0 object-contain drop-shadow-[0_8px_28px_rgba(0,0,0,0.8)]"
+      />
     </div>
 
     <LoadingRune v-if="contentStore.isLoading && !contentStore.isInitialized" />
@@ -68,29 +70,29 @@ function expansionBorderAccent(exp: Expansion) {
         v-for="exp in contentStore.expansions"
         :key="exp.id"
         :to="`/expansions/${exp.slug}`"
-        class="group relative rounded-2xl overflow-hidden border bg-wow-surface-950 flex flex-col transition-transform duration-500 hover:-translate-y-1.5"
-        :style="expansionBorderAccent(exp)"
+        class="group relative rounded-lg overflow-hidden wow-parchment-card flex flex-col hover:-translate-y-0.5"
       >
         <!-- Artwork Header -->
-        <div class="relative aspect-[16/10] overflow-hidden">
+        <div class="relative aspect-[16/10] overflow-hidden border-b border-wow-border/40 bg-black">
           <img
-            :src="exp.bannerArtwork"
+            :src="toThumbUrl(exp.bannerArtwork)"
             :alt="exp.name"
-            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-108"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
           />
           <div
             class="absolute inset-0 bg-gradient-to-t from-wow-surface-950 via-wow-surface-950/35 to-transparent"
           ></div>
 
-          <div class="absolute top-4 left-4 flex items-center gap-2">
+          <div class="absolute top-3 left-3 flex items-center gap-2">
             <span
-              class="w-9 h-9 rounded-xl bg-black/65 backdrop-blur-md border flex items-center justify-center"
-              :style="{ borderColor: `${exp.theme.primary}80`, color: exp.theme.accent }"
+              class="w-8 h-8 rounded-md bg-black/80 border border-wow-border-strong/65 flex items-center justify-center text-wow-accent-light"
             >
-              <component :is="iconFor(exp.emblemIcon)" class="w-5 h-5" />
+              <component :is="iconFor(exp.emblemIcon)" class="w-4 h-4" />
             </span>
             <span
-              class="px-2.5 py-1 rounded-lg bg-black/65 backdrop-blur-md border border-white/10 font-mono text-xs text-wow-text"
+              class="px-2 py-0.5 rounded bg-black/80 border border-wow-border/45 font-mono text-xs text-wow-text"
             >
               {{ exp.releaseYear }}
             </span>
@@ -98,7 +100,7 @@ function expansionBorderAccent(exp: Expansion) {
 
           <button
             type="button"
-            class="absolute bottom-4 right-4 inline-flex items-center gap-2 px-3.5 py-2 rounded-xl wow-gold-button font-display text-[11px] uppercase tracking-wider font-bold cursor-pointer"
+            class="absolute bottom-3 right-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-md wow-gold-button font-display text-[11px] uppercase tracking-wider font-bold cursor-pointer"
             @click="playExpansionRadio($event, exp.id)"
           >
             <Play class="w-3.5 h-3.5 fill-current" />

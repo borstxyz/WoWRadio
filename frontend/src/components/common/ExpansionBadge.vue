@@ -12,17 +12,17 @@ const badgeMeta = computed(() => {
     case 'classic':
       return {
         label: props.compact ? 'Classic' : 'WoW Classic',
-        classes: 'border-[#d6aa4e]/55 bg-[#d6aa4e]/14 text-[#f5d88b]',
+        classes: 'border-[#c89d46]/70 bg-[#2b2010]/90 text-[#ffe680]',
       };
     case 'tbc':
       return {
         label: props.compact ? 'TBC' : 'Burning Crusade',
-        classes: 'border-[#45c49e]/55 bg-[#45c49e]/14 text-[#8ef7d2]',
+        classes: 'border-[#5a8c62]/70 bg-[#162418]/90 text-[#b7d9b8]',
       };
     case 'wotlk':
       return {
         label: props.compact ? 'WotLK' : 'Wrath of the Lich King',
-        classes: 'border-[#6db4e8]/55 bg-[#6db4e8]/14 text-[#b5e0ff]',
+        classes: 'border-[#52789e]/70 bg-[#121e2b]/90 text-[#bcd4eb]',
       };
   }
 });
@@ -30,7 +30,7 @@ const badgeMeta = computed(() => {
 
 <template>
   <span
-    class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-display font-semibold tracking-wider uppercase border backdrop-blur-sm"
+    class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-display font-semibold tracking-wider uppercase border"
     :class="badgeMeta.classes"
   >
     {{ badgeMeta.label }}

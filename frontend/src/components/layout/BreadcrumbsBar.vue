@@ -59,7 +59,7 @@ const breadcrumbs = computed<BreadcrumbItem[]>(() => {
 <template>
   <div
     v-if="breadcrumbs.length > 0"
-    class="relative z-20 border-b border-wow-border/15 bg-wow-surface-950/75 backdrop-blur-md transition-colors duration-300"
+    class="relative z-20 border-b border-wow-border/30 bg-wow-surface-950"
   >
     <nav
       aria-label="Breadcrumb"

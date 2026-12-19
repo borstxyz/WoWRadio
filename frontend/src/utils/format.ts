@@ -11,3 +11,14 @@ export function formatDuration(seconds: number): string {
   }
   return `${mins}:${pad(secs)}`;
 }
+
+/**
+ * Maps a full-size /artwork/<file>.jpg URL to its lightweight 480x270 thumbnail
+ * generated in /artwork/thumbs/<file>.jpg for fast carousels and grids.
+ */
+export function toThumbUrl(url: string): string {
+  if (!url || !url.startsWith('/artwork/') || url.startsWith('/artwork/thumbs/')) {
+    return url;
+  }
+  return url.replace('/artwork/', '/artwork/thumbs/');
+}
