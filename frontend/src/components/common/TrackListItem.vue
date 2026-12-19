@@ -1,0 +1,138 @@
+<script setup lang="ts">
+import { computed } from 'vue';
+import { RouterLink } from 'vue-router';
+import { Heart, Pause, Play, Sparkles } from 'lucide-vue-next';
+import type { EnrichedTrack } from '@/types';
+import { usePlayerStore } from '@/stores/player';
+import { useFavoritesStore } from '@/stores/favorites';
+import { formatDuration } from '@/utils/format';
+
+const props = withDefaults(
+  defineProps<{
+    track: EnrichedTrack;
+    queue?: EnrichedTrack[];
+    showLocation?: boolean;
+    index?: number;
+  }>(),
+  {
+    showLocation: false,
+  },
+);
+
+const playerStore = usePlayerStore();
+const favoritesStore = useFavoritesStore();
+
+const isCurrent = computed(() => playerStore.currentTrack?.id === props.track.id);
+const isPlayingThis = computed(() => isCurrent.value && playerStore.isPlaying);
+const isFavorite = computed(() => favoritesStore.isTrackFavorite(props.track.id));
+
+function handlePlay(): void {
+  if (isCurrent.value) {
+    playerStore.togglePlay();
+  } else {
+    playerStore.playTrack(props.track, props.queue ?? [props.track]);
+  }
+}
+</script>
+
+<template>
+  <div
+    class="group flex items-center gap-3 sm:gap-4 px-3.5 sm:px-4 py-3 rounded-xl border transition-all duration-200 cursor-pointer"
+    :class="
+      isCurrent
+        ? 'bg-gradient-to-r from-wow-accent/18 via-wow-surface-800/90 to-wow-surface-900/90 border-wow-accent-mid/60 shadow-[0_0_24px_var(--wow-glow-soft)]'
+        : 'bg-wow-surface-900/75 hover:bg-wow-surface-850/90 border-wow-border/20 hover:border-wow-accent/45'
+    "
+    @click="handlePlay"
+  >
+    <!-- Play/Pause or Equalizer Button -->
+    <button
+      type="button"
+      class="w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-all cursor-pointer"
+      :class="
+        isCurrent
+          ? 'wow-gold-button'
+          : 'bg-black/45 border border-wow-border/40 text-wow-accent-light group-hover:border-wow-accent-light group-hover:bg-wow-accent/20'
+      "
+      :aria-label="isPlayingThis ? `Pause ${track.title}` : `Play ${track.title}`"
+      @click.stop="handlePlay"
+    >
+      <Pause v-if="isPlayingThis" class="w-4 h-4 fill-current" />
+      <Play v-else class="w-4 h-4 fill-current ml-0.5" />
+    </button>
+
+    <!-- Optional location thumbnail -->
+    <img
+      v-if="showLocation"
+      :src="track.locationThumbnail"
+      :alt="track.locationName"
+      class="w-10 h-10 rounded-lg object-cover border border-wow-border/35 shrink-0 hidden sm:block"
+    />
+
+    <!-- Track Title & Subtitle -->
+    <div class="min-w-0 flex-1">
+      <div class="flex items-center gap-2">
+        <p
+          class="font-display text-sm font-semibold truncate"
+          :class="isCurrent ? 'text-wow-accent-bright' : 'text-wow-text-heading group-hover:text-wow-text-bright'"
+        >
+          {{ track.title }}
+        </p>
+        <span
+          v-if="track.isAmbientLoop"
+          class="hidden sm:inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] uppercase tracking-wider bg-wow-accent/12 text-wow-accent-mid border border-wow-accent/25 shrink-0"
+          title="Long-form ambient soundscape"
+        >
+          <Sparkles class="w-2.5 h-2.5" />
+          Ambience
+        </span>
+      </div>
+
+      <p class="text-xs text-wow-text-muted truncate mt-0.5">
+        <template v-if="showLocation">
+          <RouterLink
+            :to="`/location/${track.locationSlug}`"
+            class="text-wow-accent hover:underline"
+            @click.stop
+          >
+            {{ track.locationName }}
+          </RouterLink>
+          <span class="mx-1.5 text-wow-text-faint">•</span>
+          <span>{{ track.expansionShortName }}</span>
+          <span class="mx-1.5 text-wow-text-faint hidden md:inline">•</span>
+        </template>
+        <span :class="showLocation ? 'hidden md:inline' : ''">
+          {{ track.subtitle }}
+        </span>
+      </p>
+    </div>
+
+    <!-- Category & Mood pills -->
+    <div class="hidden lg:flex items-center gap-2 shrink-0">
+      <span
+        class="px-2.5 py-1 rounded-md text-[11px] font-display tracking-wide bg-black/40 border border-wow-border/25 text-wow-text-soft"
+      >
+        {{ track.categoryName }}
+      </span>
+      <span class="text-xs text-wow-text-dim w-32 text-right truncate">
+        {{ track.mood }}
+      </span>
+    </div>
+
+    <!-- Duration & Favorite -->
+    <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+      <span class="text-xs font-mono text-wow-text-dim tabular-nums">
+        {{ formatDuration(track.durationSeconds) }}
+      </span>
+      <button
+        type="button"
+        class="p-1.5 rounded-full hover:bg-white/5 transition-colors cursor-pointer"
+        :class="isFavorite ? 'text-rose-500' : 'text-wow-text-faint hover:text-wow-accent-light'"
+        :title="isFavorite ? 'Remove from favorites' : 'Add to favorites'"
+        @click.stop="favoritesStore.toggleTrackFavorite(track.id)"
+      >
+        <Heart class="w-4 h-4" :class="{ 'fill-current': isFavorite }" />
+      </button>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "zones-landscapes",
+    "slug": "zones-landscapes",
+    "name": "Zones & Landscapes",
+    "shortName": "Zones",
+    "description": "Expansive wilderness soundscapes — sunlit woods, haunted roads, floating emerald plains, and snow-covered mountain valleys.",
+    "icon": "compass"
+  },
+  {
+    "id": "cities",
+    "slug": "cities",
+    "name": "Cities",
+    "shortName": "Cities",
+    "description": "Majestic capital anthems, bustling stone squares, roaring subterranean forges, and floating arcane sanctuaries.",
+    "icon": "castle"
+  },
+  {
+    "id": "dungeons",
+    "slug": "dungeons",
+    "name": "Dungeons",
+    "shortName": "Dungeons",
+    "description": "Moody subterranean caverns, echoing cathedral halls, and ancient strongholds built for five brave adventurers.",
+    "icon": "swords"
+  },
+  {
+    "id": "raids",
+    "slug": "raids",
+    "name": "Raids",
+    "shortName": "Raids",
+    "description": "Monumental orchestral scores from Azeroth's most legendary raid encounters — molten caverns, haunted spires, and frozen citadels.",
+    "icon": "skull"
+  },
+  {
+    "id": "special-ambience",
+    "slug": "special-ambience",
+    "name": "Special Ambience",
+    "shortName": "Special",
+    "description": "Rain-soaked forests, crackling hearthside taverns, long cross-continent journeys, and tranquil weather loops.",
+    "icon": "sparkles"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "classic",
+    "slug": "classic",
+    "name": "World of Warcraft Classic",
+    "shortName": "Classic",
+    "subtitle": "The Original Azeroth — Eastern Kingdoms & Kalimdor",
+    "releaseYear": 2004,
+    "description": "Step back into the dawn of Azeroth. Wander sun-dappled forests, haunted twilight roads, grand stone capitals, and molten subterranean depths filled with timeless orchestral melodies.",
+    "loreQuote": "Four years have passed since the mortal races banded together and stood united against the might of the Burning Legion.",
+    "bannerArtwork": "/artwork/elwynn-forest.jpg",
+    "emblemIcon": "shield",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#d4a64a",
+      "secondary": "#8b5e2b",
+      "accent": "#f3d284",
+      "glow": "rgba(212, 166, 74, 0.38)",
+      "vignette": "rgba(18, 13, 8, 0.78)"
+    }
+  },
+  {
+    "id": "tbc",
+    "slug": "tbc",
+    "name": "The Burning Crusade",
+    "shortName": "Burning Crusade",
+    "subtitle": "Beyond the Dark Portal — The Shattered Realm of Outland",
+    "releaseYear": 2007,
+    "description": "Pass through the Dark Portal into a fractured world of bioluminescent fungal marshes, emerald floating islands, enchanted twilight spires, and haunted arcane towers.",
+    "loreQuote": "You are not prepared.",
+    "bannerArtwork": "/artwork/zangarmarsh.jpg",
+    "emblemIcon": "flame",
+    "particlePreset": "spores",
+    "theme": {
+      "primary": "#45c49e",
+      "secondary": "#287662",
+      "accent": "#8ef7d2",
+      "glow": "rgba(69, 196, 158, 0.35)",
+      "vignette": "rgba(7, 19, 18, 0.80)"
+    }
+  },
+  {
+    "id": "wotlk",
+    "slug": "wotlk",
+    "name": "Wrath of the Lich King",
+    "shortName": "Wrath of the Lich King",
+    "subtitle": "The Frozen Roof of the World — Northrend",
+    "releaseYear": 2008,
+    "description": "Sail north across icy fjords to pine-scented mountain timberlands, floating violet cities, titan citadels, and the windswept glacial bastion of the Lich King.",
+    "loreQuote": "My son... the day you were born, the very forests of Lordaeron whispered the name, Arthas.",
+    "bannerArtwork": "/artwork/grizzly-hills.jpg",
+    "emblemIcon": "snowflake",
+    "particlePreset": "snow",
+    "theme": {
+      "primary": "#6db4e8",
+      "secondary": "#2c5f8a",
+      "accent": "#b5e0ff",
+      "glow": "rgba(109, 180, 232, 0.36)",
+      "vignette": "rgba(8, 15, 24, 0.82)"
+    }
+  }
+]

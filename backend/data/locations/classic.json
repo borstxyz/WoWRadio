@@ -1,0 +1,700 @@
+[
+  {
+    "id": "elwynn-forest",
+    "slug": "elwynn-forest",
+    "name": "Elwynn Forest",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Eastern Kingdoms",
+    "faction": "Alliance",
+    "levelRange": "1–10",
+    "featuredInExplore": true,
+    "exploreOrder": 1,
+    "summary": "Golden afternoon sunbeams, ancient towering oaks, and the warm nostalgia of Northshire Abbey and Goldshire.",
+    "loreQuote": "Where every young hero of Stormwind first took up sword and staff beneath the golden canopy.",
+    "atmosphereDescription": "Warm dappled sunlight, gentle birdsong, distant tavern lutes, and peaceful rolling strings.",
+    "artwork": "/artwork/elwynn-forest.jpg",
+    "thumbnail": "/artwork/elwynn-forest.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#e2b254",
+      "secondary": "#6d8c42",
+      "accent": "#fce09c",
+      "glow": "rgba(226, 178, 84, 0.42)",
+      "vignette": "rgba(18, 16, 8, 0.72)"
+    },
+    "tracks": [
+      {
+        "id": "elwynn-everness",
+        "title": "Elwynn Forest — Golden Canopy & Ambience",
+        "subtitle": "Peaceful woodland strings, birdsong & gentle breeze",
+        "youtubeId": "MW4fASDkQXA",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Warm & Nostalgic",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["forest", "peaceful", "goldshire", "northshire", "classic", "study"]
+      },
+      {
+        "id": "elwynn-meisio",
+        "title": "Vanilla Elwynn Forest — Complete 3-Hour Journey",
+        "subtitle": "Full Classic zone score with authentic wildlife ambience",
+        "youtubeId": "aKKpqIw-D0A",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 10800,
+        "mood": "Serene & Timeless",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["vanilla", "forest", "ambient", "long-play"]
+      },
+      {
+        "id": "elwynn-rain-special",
+        "title": "Elwynn Forest Rain — Shelter Beneath the Oaks",
+        "subtitle": "Soft rainfall patter blended with tranquil woodland melodies",
+        "youtubeId": "XQPL-8bWjLc",
+        "categoryId": "special-ambience",
+        "durationSeconds": 10800,
+        "mood": "Cozy & Rainy",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["rain", "cozy", "asmr", "relaxing", "special"]
+      },
+      {
+        "id": "elwynn-return",
+        "title": "Return to Elwynn — Goldshire Lanterns at Dusk",
+        "subtitle": "Evening forest stillness and nostalgic hearthside cues",
+        "youtubeId": "lDB41oCWt_0",
+        "categoryId": "special-ambience",
+        "durationSeconds": 10800,
+        "mood": "Evening Nostalgia",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["dusk", "goldshire", "nostalgia", "tavern"]
+      }
+    ]
+  },
+  {
+    "id": "westfall",
+    "slug": "westfall",
+    "name": "Westfall",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Eastern Kingdoms",
+    "faction": "Alliance",
+    "levelRange": "10–20",
+    "featuredInExplore": true,
+    "exploreOrder": 4,
+    "summary": "Windswept amber farmlands, creaking windmills, and golden coastal cliffs overlooking the Great Sea.",
+    "loreQuote": "Once the breadbasket of Stormwind, now whispered over by dry autumn winds and Defias shadows.",
+    "atmosphereDescription": "Solitary acoustic guitars, rustling golden wheat, distant coastal gulls, and wistful horizon chords.",
+    "artwork": "/artwork/westfall.jpg",
+    "thumbnail": "/artwork/westfall.jpg",
+    "particlePreset": "leaves",
+    "theme": {
+      "primary": "#d9923b",
+      "secondary": "#8c4e23",
+      "accent": "#f6c982",
+      "glow": "rgba(217, 146, 59, 0.38)",
+      "vignette": "rgba(24, 15, 8, 0.76)"
+    },
+    "tracks": [
+      {
+        "id": "westfall-everness",
+        "title": "Westfall — Golden Plains & Sentinel Hill",
+        "subtitle": "Melancholic sunset plains with warm wind ambience",
+        "youtubeId": "Z3O2r5K8e9A",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Wistful & Sunlit",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["plains", "sunset", "windmill", "classic", "nostalgic"]
+      },
+      {
+        "id": "westfall-mixplay",
+        "title": "Westfall Coastline — Lighthouse Dusk Ambience",
+        "subtitle": "Dry autumn breeze and gentle frontier melodies",
+        "youtubeId": "L27G4qqCaOs",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Calm & Solitary",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["frontier", "coast", "relaxing"]
+      }
+    ]
+  },
+  {
+    "id": "duskwood",
+    "slug": "duskwood",
+    "name": "Duskwood",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Eastern Kingdoms",
+    "faction": "Contested",
+    "levelRange": "18–30",
+    "featuredInExplore": true,
+    "exploreOrder": 5,
+    "summary": "A perpetually shadowed forest shrouded in silver mist, lit only by flickering road lanterns and pale moonlight.",
+    "loreQuote": "Stay on the lantern-lit road to Darkshire, traveler, for Stitches still walks the fog.",
+    "atmosphereDescription": "Eerie twilight chimes, distant wolves, whispering mist, and haunting dark-fantasy strings.",
+    "artwork": "/artwork/duskwood.jpg",
+    "thumbnail": "/artwork/duskwood.jpg",
+    "particlePreset": "mist",
+    "theme": {
+      "primary": "#7c9ab5",
+      "secondary": "#324152",
+      "accent": "#d9a959",
+      "glow": "rgba(124, 154, 181, 0.32)",
+      "vignette": "rgba(7, 10, 16, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "duskwood-everness",
+        "title": "Duskwood — Lanterns Along the Darkshire Road",
+        "subtitle": "Haunting misty forest ambience and midnight whispers",
+        "youtubeId": "jpb1nH2q_0k",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Haunting & Mysterious",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["dark", "mist", "night", "darkshire", "spooky"]
+      },
+      {
+        "id": "duskwood-meisio",
+        "title": "Duskwood — Twilight Grove & Raven Hill",
+        "subtitle": "Classic shadowed woods with crackling torches and owls",
+        "youtubeId": "oxK1ubI0JTo",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Gothic & Atmospheric",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["gothic", "fog", "focus", "classic"]
+      }
+    ]
+  },
+  {
+    "id": "stranglethorn-vale",
+    "slug": "stranglethorn-vale",
+    "name": "Stranglethorn Vale",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Eastern Kingdoms",
+    "faction": "Contested",
+    "levelRange": "30–45",
+    "featuredInExplore": true,
+    "exploreOrder": 7,
+    "summary": "Untamed emerald jungles hiding ancient moss-grown Gurubashi temples, rushing waterfalls, and Booty Bay harbors.",
+    "loreQuote": "Beneath the humid jungle canopy, ancient troll drums echo across forgotten stone ziggurats.",
+    "atmosphereDescription": "Lush rainforest wildlife, rhythmic tribal percussion, flowing jungle rivers, and golden mist.",
+    "artwork": "/artwork/stranglethorn-vale.jpg",
+    "thumbnail": "/artwork/stranglethorn-vale.jpg",
+    "particlePreset": "rain",
+    "theme": {
+      "primary": "#49b879",
+      "secondary": "#1d5e43",
+      "accent": "#d9b45b",
+      "glow": "rgba(73, 184, 121, 0.36)",
+      "vignette": "rgba(6, 18, 12, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "stv-meisio",
+        "title": "Stranglethorn Vale — Emerald Canopy & Ruins",
+        "subtitle": "Three hours of untamed Classic jungle music & ambience",
+        "youtubeId": "9fWeZxI2SDQ",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 10800,
+        "mood": "Adventurous & Lush",
+        "composer": "Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["jungle", "adventure", "tropical", "classic"]
+      },
+      {
+        "id": "stv-zulgurub-everness",
+        "title": "Stranglethorn Vale & Zul'Gurub — Ancient Drums",
+        "subtitle": "Mystical jungle percussion and temple ruins soundscape",
+        "youtubeId": "Gli5allDOa8",
+        "categoryId": "raids",
+        "durationSeconds": 3600,
+        "mood": "Mystical & Primal",
+        "composer": "Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["zulgurub", "troll", "jungle", "raid"]
+      }
+    ]
+  },
+  {
+    "id": "the-barrens",
+    "slug": "the-barrens",
+    "name": "The Barrens",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Kalimdor",
+    "faction": "Horde",
+    "levelRange": "10–25",
+    "featuredInExplore": false,
+    "summary": "Endless sun-baked savannah stretching across central Kalimdor, anchored by the Crossroads and Ratchet's sea breeze.",
+    "loreQuote": "Under the endless amber sky of Kalimdor, horn calls drift across the savannah toward the Crossroads.",
+    "atmosphereDescription": "Warm savannah winds, sweeping tribal horns, lonely flutes, and shimmering desert heat.",
+    "artwork": "/artwork/westfall.jpg",
+    "thumbnail": "/artwork/westfall.jpg",
+    "artworkFilter": "saturate(1.15) hue-rotate(-14deg) contrast(1.06)",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#d6813a",
+      "secondary": "#7d3a1c",
+      "accent": "#f2be7e",
+      "glow": "rgba(214, 129, 58, 0.36)",
+      "vignette": "rgba(26, 13, 7, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "barrens-meisio",
+        "title": "The Barrens — Crossroads Savannah Ambience",
+        "subtitle": "Iconic Kalimdor flutes, drums, and wide-open prairie winds",
+        "youtubeId": "FDba-zlFwZQ",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Expansive & Nostalgic",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["horde", "kalimdor", "savannah", "crossroads"]
+      }
+    ]
+  },
+  {
+    "id": "dun-morogh",
+    "slug": "dun-morogh",
+    "name": "Dun Morogh",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Eastern Kingdoms",
+    "faction": "Alliance",
+    "levelRange": "1–10",
+    "featuredInExplore": false,
+    "summary": "Crisp snow-blanketed dwarven peaks, warm tavern hearths in Kharanos, and pine valleys beneath Ironforge Mountain.",
+    "loreQuote": "The frost may bite hard in Dun Morogh, but a dwarven hearth is never far away.",
+    "atmosphereDescription": "Gentle snowfall, crisp mountain air, warm brass chords, and hearthside comfort.",
+    "artwork": "/artwork/grizzly-hills.jpg",
+    "thumbnail": "/artwork/grizzly-hills.jpg",
+    "artworkFilter": "saturate(0.82) brightness(0.95) hue-rotate(8deg)",
+    "particlePreset": "snow",
+    "theme": {
+      "primary": "#8dc2e6",
+      "secondary": "#405c78",
+      "accent": "#f0c97d",
+      "glow": "rgba(141, 194, 230, 0.34)",
+      "vignette": "rgba(10, 15, 22, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "dun-morogh-meisio",
+        "title": "Vanilla Dun Morogh — Snowfall Over Kharanos",
+        "subtitle": "Tranquil wintry melodies and crunching snow ambience",
+        "youtubeId": "7ll_i-QKM2E",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Crisp & Cozy",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["snow", "dwarf", "kharanos", "winter"]
+      },
+      {
+        "id": "dun-morogh-journey",
+        "title": "A Peaceful Walk — Dun Morogh to Hillsbrad Foothills",
+        "subtitle": "Cross-region wintry and pastoral journey ambience",
+        "youtubeId": "DEnK9DLg-z0",
+        "categoryId": "special-ambience",
+        "durationSeconds": 7200,
+        "mood": "Meditative Journey",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["journey", "walking", "relaxing", "special"]
+      }
+    ]
+  },
+  {
+    "id": "stormwind-city",
+    "slug": "stormwind-city",
+    "name": "Stormwind City",
+    "expansionId": "classic",
+    "categoryId": "cities",
+    "region": "Eastern Kingdoms",
+    "faction": "Alliance",
+    "featuredInExplore": true,
+    "exploreOrder": 8,
+    "summary": "The gleaming white-stone bastion of humanity, crowned by cobalt spires, heroic bridge statues, and booming cathedral choirs.",
+    "loreQuote": "Stand tall beneath the golden lion banner — the bells of the Cathedral of Light echo across the canals.",
+    "atmosphereDescription": "Soaring brass fanfares, angelic choirs, fountain waters, and bustling Trade District warmth.",
+    "artwork": "/artwork/stormwind.jpg",
+    "thumbnail": "/artwork/stormwind.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#4f8fe3",
+      "secondary": "#1d4580",
+      "accent": "#ebd07a",
+      "glow": "rgba(79, 143, 227, 0.38)",
+      "vignette": "rgba(8, 14, 26, 0.76)"
+    },
+    "tracks": [
+      {
+        "id": "stormwind-everness",
+        "title": "Stormwind City — Cathedral Square & Canals",
+        "subtitle": "Grand orchestral theme blended with peaceful city ambience",
+        "youtubeId": "roMWEeV2P4U",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Heroic & Majestic",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["city", "alliance", "choir", "iconic"]
+      },
+      {
+        "id": "stormwind-meisio",
+        "title": "Stormwind Classic — Valley of Heroes to Mage Quarter",
+        "subtitle": "Immersive stone courtyard ambience and timeless fanfare",
+        "youtubeId": "W78axzdHRj4",
+        "categoryId": "cities",
+        "durationSeconds": 7200,
+        "mood": "Noble & Uplifting",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["capital", "classic", "orchestral"]
+      },
+      {
+        "id": "stormwind-ost",
+        "title": "Stormwind City Theme — Original Classic Suite",
+        "subtitle": "Pure orchestral masterpiece from the 2004 soundtrack",
+        "youtubeId": "QYidb1LvMs8",
+        "categoryId": "cities",
+        "durationSeconds": 135,
+        "mood": "Triumphant",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": false,
+        "tags": ["ost", "fanfare", "classic"]
+      }
+    ]
+  },
+  {
+    "id": "ironforge",
+    "slug": "ironforge",
+    "name": "Ironforge",
+    "expansionId": "classic",
+    "categoryId": "cities",
+    "region": "Eastern Kingdoms",
+    "faction": "Alliance",
+    "featuredInExplore": false,
+    "summary": "Carved deep within the fiery heart of Khaz Modan, where ringing anvils and molten channels warm stone halls.",
+    "loreQuote": "Keep yer feet on the ground! The Great Forge has burned unbroken for centuries.",
+    "atmosphereDescription": "Crackling magma pits, rhythmic blacksmith hammers, and proud dwarven brass.",
+    "artwork": "/artwork/molten-core.jpg",
+    "thumbnail": "/artwork/molten-core.jpg",
+    "artworkFilter": "brightness(0.95) saturate(0.9) hue-rotate(8deg)",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#e07b39",
+      "secondary": "#7a3414",
+      "accent": "#f7c772",
+      "glow": "rgba(224, 123, 57, 0.38)",
+      "vignette": "rgba(22, 10, 6, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "ironforge-everness",
+        "title": "Ironforge — The Great Forge & Commons",
+        "subtitle": "Warm subterranean anvil echoes and regal dwarven horns",
+        "youtubeId": "aFbCofgwdXo",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Stalwart & Warm",
+        "composer": "Glenn Stafford",
+        "isAmbientLoop": true,
+        "tags": ["dwarf", "forge", "city", "classic"]
+      },
+      {
+        "id": "ironforge-meisio",
+        "title": "Ironforge Classic — Halls of Stone & Fire",
+        "subtitle": "Full subterranean capital ambience",
+        "youtubeId": "AMNb5wreFDc",
+        "categoryId": "cities",
+        "durationSeconds": 7200,
+        "mood": "Resonant & Cozy",
+        "composer": "Glenn Stafford",
+        "isAmbientLoop": true,
+        "tags": ["capital", "embers", "ambience"]
+      }
+    ]
+  },
+  {
+    "id": "orgrimmar",
+    "slug": "orgrimmar",
+    "name": "Orgrimmar",
+    "expansionId": "classic",
+    "categoryId": "cities",
+    "region": "Kalimdor",
+    "faction": "Horde",
+    "featuredInExplore": false,
+    "summary": "The red-canyon fortress of the Horde, echoing with war drums, blazing braziers, and the pride of Durotar.",
+    "loreQuote": "Strength and honor resound between the spiked canyon walls of the Valley of Strength.",
+    "atmosphereDescription": "Deep war drums, desert canyon winds, crackling braziers, and bold brass motifs.",
+    "artwork": "/artwork/molten-core.jpg",
+    "thumbnail": "/artwork/molten-core.jpg",
+    "artworkFilter": "sepia(0.35) saturate(1.25) brightness(0.9)",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#cf4a32",
+      "secondary": "#6e1c14",
+      "accent": "#f0a95b",
+      "glow": "rgba(207, 74, 50, 0.38)",
+      "vignette": "rgba(24, 9, 7, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "orgrimmar-meisio",
+        "title": "Orgrimmar — Valley of Strength & War Drums",
+        "subtitle": "Classic Horde capital ambience beneath the Durotar sun",
+        "youtubeId": "i4yBk436p0M",
+        "categoryId": "cities",
+        "durationSeconds": 7200,
+        "mood": "Fierce & Proud",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["horde", "drums", "city", "durotar"]
+      },
+      {
+        "id": "orgrimmar-vanilla-2h",
+        "title": "Vanilla Orgrimmar — Canyon Braziers at Dusk",
+        "subtitle": "Two hours of classic Horde fortress atmosphere",
+        "youtubeId": "JG7vEn0LwNQ",
+        "categoryId": "cities",
+        "durationSeconds": 7200,
+        "mood": "Grounded & Bold",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["vanilla", "horde", "canyon"]
+      }
+    ]
+  },
+  {
+    "id": "the-deadmines",
+    "slug": "the-deadmines",
+    "name": "The Deadmines",
+    "expansionId": "classic",
+    "categoryId": "dungeons",
+    "region": "Westfall, Eastern Kingdoms",
+    "faction": "Contested",
+    "levelRange": "17–26",
+    "featuredInExplore": false,
+    "summary": "Twisting torchlit mine shafts beneath Moonbrook leading to an underground cove housing a Defias juggernaut.",
+    "loreQuote": "Lapdogs, all of you! Deep beneath Westfall, Edwin VanCleef's Brotherhood forges its wrath.",
+    "atmosphereDescription": "Echoing mine tunnels, distant creaking timber, muffled waves, and tense dungeon strings.",
+    "artwork": "/artwork/westfall.jpg",
+    "thumbnail": "/artwork/westfall.jpg",
+    "artworkFilter": "brightness(0.68) contrast(1.18) saturate(0.85)",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#c77d3c",
+      "secondary": "#4f2d18",
+      "accent": "#ebd099",
+      "glow": "rgba(199, 125, 60, 0.34)",
+      "vignette": "rgba(14, 10, 7, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "deadmines-westfall-depths",
+        "title": "The Deadmines — Moonbrook Mines & Defias Caverns",
+        "subtitle": "Nostalgic low-level Alliance dungeon & Westfall atmosphere",
+        "youtubeId": "Jygc7mVVTdA",
+        "categoryId": "dungeons",
+        "durationSeconds": 3600,
+        "mood": "Tense & Adventurous",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["dungeon", "deadmines", "vancleef", "classic"]
+      }
+    ]
+  },
+  {
+    "id": "scarlet-monastery",
+    "slug": "scarlet-monastery",
+    "name": "Scarlet Monastery",
+    "expansionId": "classic",
+    "categoryId": "dungeons",
+    "region": "Tirisfal Glades, Eastern Kingdoms",
+    "faction": "Contested",
+    "levelRange": "26–45",
+    "featuredInExplore": false,
+    "summary": "A candlelit crimson-bannered abbey of four wings—Graveyard, Library, Armory, and Cathedral—steeped in zealotry.",
+    "loreQuote": "Arise, my champion! Echoes of sacred choirs drift through the silent cloisters.",
+    "atmosphereDescription": "Resonant gothic stone halls, distant monastic chants, flickering sconces, and solemn strings.",
+    "artwork": "/artwork/duskwood.jpg",
+    "thumbnail": "/artwork/duskwood.jpg",
+    "artworkFilter": "hue-rotate(-32deg) saturate(1.25) brightness(0.85)",
+    "particlePreset": "mist",
+    "theme": {
+      "primary": "#b84040",
+      "secondary": "#4f171c",
+      "accent": "#e6b873",
+      "glow": "rgba(184, 64, 64, 0.35)",
+      "vignette": "rgba(18, 7, 9, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "scarlet-cathedral-ambience",
+        "title": "Scarlet Monastery — Cloisters & Shadowed Abbey",
+        "subtitle": "Haunting classic dungeon and dark Tirisfal atmosphere",
+        "youtubeId": "oxK1ubI0JTo",
+        "categoryId": "dungeons",
+        "durationSeconds": 7200,
+        "mood": "Solemn & Gothic",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["dungeon", "scarlet", "cathedral", "gothic"]
+      }
+    ]
+  },
+  {
+    "id": "molten-core",
+    "slug": "molten-core",
+    "name": "Molten Core",
+    "expansionId": "classic",
+    "categoryId": "raids",
+    "region": "Blackrock Mountain",
+    "faction": "Contested",
+    "levelRange": "60 (40-Player Raid)",
+    "featuredInExplore": true,
+    "exploreOrder": 10,
+    "summary": "A colossal subterranean caldera of glowing magma bridges and obsidian caverns where Ragnaros the Firelord slumbers.",
+    "loreQuote": "Too soon! You have awakened me too soon, Executus!",
+    "atmosphereDescription": "Rumbling volcanic chasms, drifting fiery embers, ominous low brass, and ancient elemental fury.",
+    "artwork": "/artwork/molten-core.jpg",
+    "thumbnail": "/artwork/molten-core.jpg",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#f06529",
+      "secondary": "#8c230e",
+      "accent": "#ffb85c",
+      "glow": "rgba(240, 101, 41, 0.45)",
+      "vignette": "rgba(24, 7, 4, 0.84)"
+    },
+    "tracks": [
+      {
+        "id": "molten-core-meisio",
+        "title": "Molten Core — Volcanic Depths of Blackrock",
+        "subtitle": "Crackling lava rivers and iconic 40-man raid ambience",
+        "youtubeId": "zBZ5g4n9BrU",
+        "categoryId": "raids",
+        "durationSeconds": 7200,
+        "mood": "Ominous & Fiery",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["raid", "ragnaros", "fire", "blackrock", "classic"]
+      }
+    ]
+  },
+  {
+    "id": "ahn-qiraj",
+    "slug": "ahn-qiraj",
+    "name": "Temple of Ahn'Qiraj",
+    "expansionId": "classic",
+    "categoryId": "raids",
+    "region": "Silithus, Kalimdor",
+    "faction": "Contested",
+    "levelRange": "60 (40-Player Raid)",
+    "featuredInExplore": false,
+    "summary": "Cyclopean obsidian monoliths buried beneath the shifting crimson sands of Silithus, echoing with whispers of an Old God.",
+    "loreQuote": "Your heart will explode... Ancient winds sweep across the Scarab Wall.",
+    "atmosphereDescription": "Howling desert sands, eerie alien resonance, and cavernous temple silence.",
+    "artwork": "/artwork/westfall.jpg",
+    "thumbnail": "/artwork/westfall.jpg",
+    "artworkFilter": "hue-rotate(-25deg) saturate(0.85) contrast(1.2) brightness(0.72)",
+    "particlePreset": "mist",
+    "theme": {
+      "primary": "#c49a52",
+      "secondary": "#5c3b20",
+      "accent": "#b882d4",
+      "glow": "rgba(196, 154, 82, 0.34)",
+      "vignette": "rgba(16, 10, 14, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "ahnqiraj-silithus",
+        "title": "Silithus & Gates of Ahn'Qiraj — Shifting Sands",
+        "subtitle": "Unsettling desert winds and ancient monolithic dread",
+        "youtubeId": "WQejbr0esG4",
+        "categoryId": "raids",
+        "durationSeconds": 3600,
+        "mood": "Eerie & Ancient",
+        "composer": "Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["raid", "silithus", "cthun", "desert"]
+      }
+    ]
+  },
+  {
+    "id": "azeroth-hearthside",
+    "slug": "azeroth-hearthside",
+    "name": "Lion's Pride & Azeroth Hearthside",
+    "expansionId": "classic",
+    "categoryId": "special-ambience",
+    "region": "Eastern Kingdoms & Kalimdor",
+    "faction": "Sanctuary",
+    "featuredInExplore": false,
+    "summary": "Rest your weary boots beside a crackling inn fireplace or drift across Classic Azeroth's most tranquil musical passages.",
+    "loreQuote": "Pull up a chair by the fire — rested experience awaits every wandering soul.",
+    "atmosphereDescription": "Warm hearthfire crackles, soft lutes, and multi-hour seamless Classic journeys.",
+    "artwork": "/artwork/elwynn-forest.jpg",
+    "thumbnail": "/artwork/elwynn-forest.jpg",
+    "artworkFilter": "sepia(0.28) brightness(0.84) contrast(1.08)",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#e3a44b",
+      "secondary": "#6e3f1c",
+      "accent": "#ffe0a3",
+      "glow": "rgba(227, 164, 75, 0.40)",
+      "vignette": "rgba(20, 12, 6, 0.82)"
+    },
+    "tracks": [
+      {
+        "id": "azeroth-complete-journey",
+        "title": "A Complete Journey Through Classic Azeroth",
+        "subtitle": "Seamless classic landscape music & environmental ambience",
+        "youtubeId": "xPUC7XPQgHw",
+        "categoryId": "special-ambience",
+        "durationSeconds": 10800,
+        "mood": "Deeply Nostalgic",
+        "composer": "Jason Hayes & Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["compilation", "journey", "tavern", "study", "sleep"]
+      },
+      {
+        "id": "azeroth-5h-relax",
+        "title": "5 Hours of Azeroth Hearthside & Sanctuary Ambience",
+        "subtitle": "Uninterrupted peaceful ambient soundscape for focus & rest",
+        "youtubeId": "wMSJFiUyckI",
+        "categoryId": "special-ambience",
+        "durationSeconds": 18000,
+        "mood": "Tranquil & Restorative",
+        "composer": "Blizzard Sound Team",
+        "isAmbientLoop": true,
+        "tags": ["relax", "sleep", "5-hours", "special"]
+      },
+      {
+        "id": "azeroth-1h-classic",
+        "title": "One Hour of Classic Azeroth Ambience",
+        "subtitle": "Curated nostalgic hour of original zones and inns",
+        "youtubeId": "8G_5K2_vxNo",
+        "categoryId": "special-ambience",
+        "durationSeconds": 3600,
+        "mood": "Warm & Familiar",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["classic", "hour", "inn", "nostalgia"]
+      }
+    ]
+  }
+]

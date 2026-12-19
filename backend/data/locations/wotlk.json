@@ -1,0 +1,471 @@
+[
+  {
+    "id": "grizzly-hills",
+    "slug": "grizzly-hills",
+    "name": "Grizzly Hills",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "73–75",
+    "featuredInExplore": true,
+    "exploreOrder": 3,
+    "summary": "Towering northern redwoods, snow-dusted mountain ridges, warm timber lodges, and the unforgettable nyckelharpa melody.",
+    "loreQuote": "Where the lonely cry of the nyckelharpa drifts over misty pine valleys and rushing mountain streams.",
+    "atmosphereDescription": "Soulful Nordic fiddle & nyckelharpa, whispering pine forests, crackling timber hearths, and crisp mountain air.",
+    "artwork": "/artwork/grizzly-hills.jpg",
+    "thumbnail": "/artwork/grizzly-hills.jpg",
+    "particlePreset": "snow",
+    "theme": {
+      "primary": "#d9a25f",
+      "secondary": "#3e6152",
+      "accent": "#fce0b6",
+      "glow": "rgba(217, 162, 95, 0.42)",
+      "vignette": "rgba(10, 15, 14, 0.74)"
+    },
+    "tracks": [
+      {
+        "id": "grizzly-hills-everness",
+        "title": "Grizzly Hills — Totems of the Grizzlemaw & Ambience",
+        "subtitle": "Beloved Nordic nyckelharpa melody with misty northern pine forest",
+        "youtubeId": "pWTSK5waNs8",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Heartfelt & Nostalgic",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["nyckelharpa", "nordic", "forest", "mountains", "wotlk", "iconic"]
+      },
+      {
+        "id": "grizzly-hills-meisio",
+        "title": "Grizzly Hills — Amberpine Lodge to Grizzlemaw",
+        "subtitle": "Full Wrath of the Lich King woodland score and rushing rivers",
+        "youtubeId": "y9e6TtWa_MA",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Rustic & Warm",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["amberpine", "wotlk", "study", "relaxing"]
+      },
+      {
+        "id": "grizzly-hills-day-ost",
+        "title": "Grizzly Hills Day — Pure Orchestral Theme",
+        "subtitle": "Iconic acoustic folk & orchestral daytime suite",
+        "youtubeId": "mpyInx0ldfo",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 600,
+        "mood": "Stirring & Pastoral",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "fiddle", "wotlk"]
+      },
+      {
+        "id": "grizzly-hills-ambient-worlds",
+        "title": "Grizzly Hills — Extended Timber Lodge Fireplace",
+        "subtitle": "Warm snowbound mountain refuge ambience",
+        "youtubeId": "gn3vYlkxHpE",
+        "categoryId": "special-ambience",
+        "durationSeconds": 3600,
+        "mood": "Cozy & Snowbound",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["cozy", "snow", "lodge", "special"]
+      }
+    ]
+  },
+  {
+    "id": "howling-fjord",
+    "slug": "howling-fjord",
+    "name": "Howling Fjord",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "68–72",
+    "featuredInExplore": true,
+    "exploreOrder": 7,
+    "summary": "Sheer sea-carved cliffs, blazing Vrykul watchfires, and haunting Celtic uilleann pipes echoing across icy northern waters.",
+    "loreQuote": "First landfall in Northrend — where mist curls around towering cliffs and Vrykul longships burn on the shore.",
+    "atmosphereDescription": "Celtic bagpipes & fiddle, crashing northern surf, cliffside wind, and crackling fortress pyres.",
+    "artwork": "/artwork/howling-fjord.jpg",
+    "thumbnail": "/artwork/howling-fjord.jpg",
+    "particlePreset": "mist",
+    "theme": {
+      "primary": "#cf8653",
+      "secondary": "#32495e",
+      "accent": "#f5c28e",
+      "glow": "rgba(207, 134, 83, 0.38)",
+      "vignette": "rgba(9, 13, 20, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "howling-fjord-everness",
+        "title": "Howling Fjord & Utgarde Keep — Northern Cliffs",
+        "subtitle": "Celtic fiddle, sea mist, and ancient Vrykul highland atmosphere",
+        "youtubeId": "wjTe0R2bREY",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Sweeping & Adventurous",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["fjord", "celtic", "northrend", "wotlk", "cliffs"]
+      },
+      {
+        "id": "howling-fjord-meisio",
+        "title": "Howling Fjord — Valgarde Harbor & Daggercap Bay",
+        "subtitle": "Atmospheric autumn pines, northern waves, and folk motifs",
+        "youtubeId": "nSy5HGTWNoo",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Nostalgic & Rugged",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["valgarde", "northrend", "wotlk", "ambient"]
+      }
+    ]
+  },
+  {
+    "id": "icecrown",
+    "slug": "icecrown",
+    "name": "Icecrown",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "77–80",
+    "featuredInExplore": true,
+    "exploreOrder": 12,
+    "summary": "A frozen glacial wasteland dominated by jagged saronite spires, howling blizzards, and the ominous shadow of the Frozen Throne.",
+    "loreQuote": "No king rules forever, my son — yet the biting winds of Icecrown never cease.",
+    "atmosphereDescription": "Howling arctic gales, haunting spectral choirs, crystalline frost chimes, and tragic orchestral brass.",
+    "artwork": "/artwork/icecrown.jpg",
+    "thumbnail": "/artwork/icecrown.jpg",
+    "particlePreset": "frost",
+    "theme": {
+      "primary": "#58a6eb",
+      "secondary": "#1d3a5c",
+      "accent": "#bde3ff",
+      "glow": "rgba(88, 166, 235, 0.44)",
+      "vignette": "rgba(5, 11, 20, 0.84)"
+    },
+    "tracks": [
+      {
+        "id": "icecrown-everness",
+        "title": "Icecrown — Glacial Wastes & Frozen Winds",
+        "subtitle": "Bone-chilling arctic ambience and solemn Northrend themes",
+        "youtubeId": "SIkNWR6Y-CY",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Chilling & Solemn",
+        "composer": "Jason Hayes & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["ice", "blizzard", "lich-king", "wotlk", "dark"]
+      },
+      {
+        "id": "icecrown-meisio",
+        "title": "Icecrown — Shadow Vault & Saronite Spires",
+        "subtitle": "Extended frozen frontier music and blizzard wind soundscape",
+        "youtubeId": "TnVSncRKYFY",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Bleak & Atmospheric",
+        "composer": "Jason Hayes & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["snow", "northrend", "wotlk", "focus"]
+      }
+    ]
+  },
+  {
+    "id": "storm-peaks",
+    "slug": "storm-peaks",
+    "name": "The Storm Peaks",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "77–80",
+    "featuredInExplore": false,
+    "summary": "Cloud-piercing alpine peaks carved with colossal titan statues, echoing with crystalline strings and ethereal choir harmonies.",
+    "loreQuote": "High above the clouds of Northrend, the silent architecture of the Titans endures in ice and gold.",
+    "atmosphereDescription": "Soaring alpine strings, angelic choirs, high-altitude snowfall, and breathtaking wonder.",
+    "artwork": "/artwork/icecrown.jpg",
+    "thumbnail": "/artwork/icecrown.jpg",
+    "artworkFilter": "brightness(1.12) saturate(0.82) contrast(0.96)",
+    "particlePreset": "snow",
+    "theme": {
+      "primary": "#8ec5f0",
+      "secondary": "#335478",
+      "accent": "#e3f2ff",
+      "glow": "rgba(142, 197, 240, 0.40)",
+      "vignette": "rgba(7, 13, 22, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "storm-peaks-meisio",
+        "title": "The Storm Peaks — Mountains of Thunder & Ambience",
+        "subtitle": "Majestic high-mountain orchestral suite and snow wind",
+        "youtubeId": "8r_dAp1x0mg",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Awe-Inspiring & Serene",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["mountains", "titans", "snow", "wotlk", "masterpiece"]
+      },
+      {
+        "id": "storm-peaks-day-ost",
+        "title": "Storm Peaks Day — Pure Alpine Theme",
+        "subtitle": "Crystalline strings and soaring Northrend melodies",
+        "youtubeId": "38TA-X0dXr4",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 720,
+        "mood": "Majestic & Pure",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "alpine", "wotlk"]
+      }
+    ]
+  },
+  {
+    "id": "dalaran",
+    "slug": "dalaran",
+    "name": "Dalaran",
+    "expansionId": "wotlk",
+    "categoryId": "cities",
+    "region": "Crystalsong Forest, Northrend",
+    "faction": "Sanctuary",
+    "featuredInExplore": true,
+    "exploreOrder": 9,
+    "summary": "The shimmering violet-and-gold floating city of the Kirin Tor, suspended amidst aurora-lit Northrend clouds.",
+    "loreQuote": "Citizens of Dalaran! Raise your eyes to the skies and observe the glowing spires of the Violet Citadel.",
+    "atmosphereDescription": "Delicate celesta chimes, warm magical strings, gentle fountain waters, and enchanted lantern glow.",
+    "artwork": "/artwork/dalaran.jpg",
+    "thumbnail": "/artwork/dalaran.jpg",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#a97ef2",
+      "secondary": "#432c75",
+      "accent": "#f5d384",
+      "glow": "rgba(169, 126, 242, 0.42)",
+      "vignette": "rgba(11, 9, 24, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "dalaran-everness",
+        "title": "Dalaran — Floating City of the Kirin Tor",
+        "subtitle": "Enchanting celesta melodies, fountains, and magical street ambience",
+        "youtubeId": "BV7mKCgKhZY",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Magical & Cozy",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["city", "magic", "kirin-tor", "sanctuary", "wotlk"]
+      },
+      {
+        "id": "dalaran-meisio",
+        "title": "Dalaran — Legerdemain Lounge & Runeweaver Square",
+        "subtitle": "Extended Northrend sanctuary ambience beneath violet spires",
+        "youtubeId": "c1aCOkQYDmk",
+        "categoryId": "cities",
+        "durationSeconds": 7200,
+        "mood": "Wondrous & Relaxing",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["tavern", "arcane", "study", "wotlk"]
+      },
+      {
+        "id": "dalaran-ost",
+        "title": "Dalaran — Violet Citadel Theme",
+        "subtitle": "Original Wrath of the Lich King orchestral suite",
+        "youtubeId": "9OXqV0lBcGs",
+        "categoryId": "cities",
+        "durationSeconds": 480,
+        "mood": "Regal & Enchanted",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "dalaran", "wotlk"]
+      }
+    ]
+  },
+  {
+    "id": "utgarde-keep",
+    "slug": "utgarde-keep",
+    "name": "Utgarde Keep",
+    "expansionId": "wotlk",
+    "categoryId": "dungeons",
+    "region": "Howling Fjord, Northrend",
+    "faction": "Contested",
+    "levelRange": "70–72",
+    "featuredInExplore": false,
+    "summary": "A towering stone-and-iron Vrykul stronghold overlooking Daggercap Bay, filled with roaring forges and dragon-taming halls.",
+    "loreQuote": "Ancient Vrykul warriors awaken within the fiery stone halls carved straight into the fjord cliffs.",
+    "atmosphereDescription": "Resonant Nordic drums, crackling braziers, echoing stone corridors, and fierce brass.",
+    "artwork": "/artwork/howling-fjord.jpg",
+    "thumbnail": "/artwork/howling-fjord.jpg",
+    "artworkFilter": "brightness(0.75) contrast(1.18) saturate(1.1)",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#d97a41",
+      "secondary": "#4f291c",
+      "accent": "#f5c78c",
+      "glow": "rgba(217, 122, 65, 0.36)",
+      "vignette": "rgba(16, 9, 8, 0.85)"
+    },
+    "tracks": [
+      {
+        "id": "utgarde-keep-everness",
+        "title": "Utgarde Keep — Vrykul Fortress & Cliffside Forges",
+        "subtitle": "Rugged Nordic dungeon ambience and Howling Fjord themes",
+        "youtubeId": "wjTe0R2bREY",
+        "categoryId": "dungeons",
+        "durationSeconds": 3600,
+        "mood": "Rugged & Heroic",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["dungeon", "vrykul", "nordic", "wotlk"]
+      }
+    ]
+  },
+  {
+    "id": "ulduar",
+    "slug": "ulduar",
+    "name": "Ulduar",
+    "expansionId": "wotlk",
+    "categoryId": "raids",
+    "region": "The Storm Peaks, Northrend",
+    "faction": "Contested",
+    "levelRange": "80 (10/25-Player Raid)",
+    "featuredInExplore": false,
+    "summary": "The colossal titan fortress-prison of Yogg-Saron, uniting celestial observatories, gilded halls, and cosmic mystery.",
+    "loreQuote": "I have seen worlds bathed in the Makers' flames... Stand in awe before the Halls of Stone and Celestial Planetarium.",
+    "atmosphereDescription": "Monumental cosmic choirs, ticking titan machinery, echoing marble halls, and ancient awe.",
+    "artwork": "/artwork/dalaran.jpg",
+    "thumbnail": "/artwork/dalaran.jpg",
+    "artworkFilter": "hue-rotate(-38deg) saturate(1.1) brightness(0.92)",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#69b3d9",
+      "secondary": "#284b63",
+      "accent": "#f2cf7e",
+      "glow": "rgba(105, 179, 217, 0.42)",
+      "vignette": "rgba(7, 13, 20, 0.84)"
+    },
+    "tracks": [
+      {
+        "id": "ulduar-everness",
+        "title": "Ulduar — Titan Halls & Celestial Planetarium",
+        "subtitle": "Grandiose cosmic raid music and resonant marble hall ambience",
+        "youtubeId": "EpQSBmsj5L4",
+        "categoryId": "raids",
+        "durationSeconds": 3600,
+        "mood": "Cosmic & Grandiose",
+        "composer": "Glenn Stafford & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["raid", "titans", "algalon", "wotlk", "epic"]
+      },
+      {
+        "id": "ulduar-meisio",
+        "title": "Ulduar — Antechamber to the Descent into Madness",
+        "subtitle": "Complete Wrath raid soundscape with subtle titan machinery",
+        "youtubeId": "CvIDffM07JY",
+        "categoryId": "raids",
+        "durationSeconds": 7200,
+        "mood": "Monumental & Mysterious",
+        "composer": "Glenn Stafford & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["raid", "ulduar", "yogg-saron", "wotlk"]
+      }
+    ]
+  },
+  {
+    "id": "icecrown-citadel",
+    "slug": "icecrown-citadel",
+    "name": "Icecrown Citadel",
+    "expansionId": "wotlk",
+    "categoryId": "raids",
+    "region": "Icecrown, Northrend",
+    "faction": "Contested",
+    "levelRange": "80 (10/25-Player Raid)",
+    "featuredInExplore": false,
+    "summary": "The soaring saronite spire crowning the glacier of Northrend — final seat of Arthas, the Lich King.",
+    "loreQuote": "Let them come. Frostmourne hungers.",
+    "atmosphereDescription": "Haunting boy soprano & Invincible motifs, vast frozen halls, and monumental tragic brass.",
+    "artwork": "/artwork/icecrown.jpg",
+    "thumbnail": "/artwork/icecrown.jpg",
+    "artworkFilter": "contrast(1.16) brightness(0.86) saturate(1.15)",
+    "particlePreset": "frost",
+    "theme": {
+      "primary": "#4a9be8",
+      "secondary": "#163052",
+      "accent": "#c7e7ff",
+      "glow": "rgba(74, 155, 232, 0.45)",
+      "vignette": "rgba(4, 9, 18, 0.88)"
+    },
+    "tracks": [
+      {
+        "id": "icc-everness",
+        "title": "Icecrown Citadel — The Frozen Throne & Spire",
+        "subtitle": "Tragic orchestral grandeur and echoing frozen bastion ambience",
+        "youtubeId": "ne-JwpCXUbM",
+        "categoryId": "raids",
+        "durationSeconds": 3600,
+        "mood": "Tragic & Legendary",
+        "composer": "Russell Brower & Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["raid", "arthas", "invincible", "lich-king", "wotlk"]
+      },
+      {
+        "id": "icc-meisio",
+        "title": "Icecrown Citadel — Light's Hammer to Crimson Hall",
+        "subtitle": "Complete Wrath Classic citadel musical ambience",
+        "youtubeId": "UXR_GL0rhfo",
+        "categoryId": "raids",
+        "durationSeconds": 7200,
+        "mood": "Ominous & Majestic",
+        "composer": "Russell Brower & Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["raid", "icc", "wotlk", "frozen"]
+      }
+    ]
+  },
+  {
+    "id": "wintergrasp-keep",
+    "slug": "wintergrasp-keep",
+    "name": "Wintergrasp",
+    "expansionId": "wotlk",
+    "categoryId": "special-ambience",
+    "region": "Northrend",
+    "faction": "Contested",
+    "featuredInExplore": false,
+    "summary": "A tranquil yet solemn snow-draped valley between Dragonblight and Icecrown, famed for its serene brass and snowfall.",
+    "loreQuote": "Between battles, a profound snowy hush settles over the ancient titan keep of Wintergrasp.",
+    "atmosphereDescription": "Soft snowy stillness, noble distant horns, and contemplative northern dusk.",
+    "artwork": "/artwork/grizzly-hills.jpg",
+    "thumbnail": "/artwork/grizzly-hills.jpg",
+    "artworkFilter": "hue-rotate(155deg) saturate(0.65) brightness(0.85)",
+    "particlePreset": "snow",
+    "theme": {
+      "primary": "#7fb8e0",
+      "secondary": "#2c465e",
+      "accent": "#d9eeff",
+      "glow": "rgba(127, 184, 224, 0.36)",
+      "vignette": "rgba(7, 12, 20, 0.82)"
+    },
+    "tracks": [
+      {
+        "id": "wintergrasp-theme",
+        "title": "Wintergrasp — Frozen Valley Stillness",
+        "subtitle": "Solemn orchestral brass and peaceful northern twilight",
+        "youtubeId": "H7YCEWYsBpo",
+        "categoryId": "special-ambience",
+        "durationSeconds": 420,
+        "mood": "Solemn & Contemplative",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["winter", "brass", "northrend", "special", "wotlk"]
+      }
+    ]
+  }
+]

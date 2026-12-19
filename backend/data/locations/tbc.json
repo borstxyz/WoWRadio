@@ -1,0 +1,452 @@
+[
+  {
+    "id": "zangarmarsh",
+    "slug": "zangarmarsh",
+    "name": "Zangarmarsh",
+    "expansionId": "tbc",
+    "categoryId": "zones-landscapes",
+    "region": "Outland",
+    "faction": "Contested",
+    "levelRange": "60–64",
+    "featuredInExplore": true,
+    "exploreOrder": 2,
+    "summary": "A mysterious twilight swampland of colossal bioluminescent mushrooms, misty marsh waters, and drifting cyan spores.",
+    "loreQuote": "Beneath towering glowing caps, the gentle pulse of Outland's living waters soothes every traveler from Hellfire's ash.",
+    "atmosphereDescription": "Ethereal ambient pads, dripping marsh water, glowing fungal spores, and hushed alien wonder.",
+    "artwork": "/artwork/zangarmarsh.jpg",
+    "thumbnail": "/artwork/zangarmarsh.jpg",
+    "particlePreset": "spores",
+    "theme": {
+      "primary": "#38bdf8",
+      "secondary": "#1e4b7a",
+      "accent": "#7dd3fc",
+      "glow": "rgba(56, 189, 248, 0.42)",
+      "vignette": "rgba(5, 13, 24, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "zangarmarsh-everness",
+        "title": "Zangarmarsh — Glowing Spores & Twilight Waters",
+        "subtitle": "Hypnotic Outland marsh ambience with luminous synth pads",
+        "youtubeId": "f-Ic9feSwcg",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Mysterious & Ethereal",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["swamp", "mushrooms", "outland", "tbc", "relaxing", "ambient"]
+      },
+      {
+        "id": "zangarmarsh-meisio",
+        "title": "Zangarmarsh — Cenarion Refuge to Sporeggar",
+        "subtitle": "Complete Burning Crusade swamp soundscape & wildlife",
+        "youtubeId": "bClkks53ry4",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Dreamy & Alien",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["sporeggar", "marsh", "outland", "study"]
+      }
+    ]
+  },
+  {
+    "id": "nagrand",
+    "slug": "nagrand",
+    "name": "Nagrand",
+    "expansionId": "tbc",
+    "categoryId": "zones-landscapes",
+    "region": "Outland",
+    "faction": "Contested",
+    "levelRange": "64–67",
+    "featuredInExplore": true,
+    "exploreOrder": 6,
+    "summary": "Verdant emerald hills beneath azure skies filled with floating mossy islands, cascading waterfalls, and ancient stone obelisks.",
+    "loreQuote": "The last unspoiled paradise of Draenor, where waterfalls tumble from floating islands into sunlit grass.",
+    "atmosphereDescription": "Soaring acoustic strings, warm savannah breeze, distant waterfall mist, and serene twilight chords.",
+    "artwork": "/artwork/nagrand.jpg",
+    "thumbnail": "/artwork/nagrand.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#52c47c",
+      "secondary": "#246e4b",
+      "accent": "#f0cf7a",
+      "glow": "rgba(82, 196, 124, 0.38)",
+      "vignette": "rgba(8, 20, 16, 0.72)"
+    },
+    "tracks": [
+      {
+        "id": "nagrand-everness",
+        "title": "Nagrand — Floating Islands & Emerald Horizon",
+        "subtitle": "Peaceful Outland acoustic melodies and gentle highland wind",
+        "youtubeId": "4IrA6af0SJs",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Uplifting & Peaceful",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["outland", "floating-islands", "peaceful", "tbc", "emerald"]
+      },
+      {
+        "id": "nagrand-meisio",
+        "title": "Nagrand Outland — Oshu'gun & Garadar Dusk",
+        "subtitle": "Extended Burning Crusade plains ambience and sunset themes",
+        "youtubeId": "2hjQfleE32A",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7200,
+        "mood": "Wistful & Serene",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["garadar", "talaar", "outland", "relax"]
+      }
+    ]
+  },
+  {
+    "id": "terokkar-forest",
+    "slug": "terokkar-forest",
+    "name": "Terokkar Forest",
+    "expansionId": "tbc",
+    "categoryId": "zones-landscapes",
+    "region": "Outland",
+    "faction": "Contested",
+    "levelRange": "62–65",
+    "featuredInExplore": true,
+    "exploreOrder": 9,
+    "summary": "Enchanted emerald-teal evergreen woods steeped in twilight lavender mist, framing ancient Arakkoa spires and Shattrath's gates.",
+    "loreQuote": "Tall pines whisper secrets of the fallen Arakkoa beside ethereal violet spires.",
+    "atmosphereDescription": "Haunting twilight guitars, mystical chimes, whispering conifers, and deep forest echoes.",
+    "artwork": "/artwork/terokkar-forest.jpg",
+    "thumbnail": "/artwork/terokkar-forest.jpg",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#66c2b0",
+      "secondary": "#2f5761",
+      "accent": "#c096f0",
+      "glow": "rgba(102, 194, 176, 0.36)",
+      "vignette": "rgba(9, 15, 22, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "terokkar-ost",
+        "title": "Terokkar Forest — Twilight Pines & Ethereal Spires",
+        "subtitle": "Signature Burning Crusade acoustic guitar and ambient pads",
+        "youtubeId": "NhcD2y-oWNk",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 900,
+        "mood": "Enchanted & Melancholic",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": false,
+        "tags": ["forest", "twilight", "guitar", "tbc", "outland"]
+      },
+      {
+        "id": "terokkar-journey",
+        "title": "Terokkar Forest — Wandering Beneath Ancient Canopies",
+        "subtitle": "Atmospheric Outland forest exploration & ambient soundscape",
+        "youtubeId": "BJpIbvJllaw",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Calm & Exploratory",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["outland", "tbc", "ambient", "forest"]
+      }
+    ]
+  },
+  {
+    "id": "eversong-woods",
+    "slug": "eversong-woods",
+    "name": "Eversong Woods",
+    "expansionId": "tbc",
+    "categoryId": "zones-landscapes",
+    "region": "Quel'Thalas, Eastern Kingdoms",
+    "faction": "Horde",
+    "levelRange": "1–10",
+    "featuredInExplore": false,
+    "summary": "Eternal autumn forests of golden-red canopies, ivory elven pavilions, and delicate sweeping cello melodies.",
+    "loreQuote": "Eternal spring and autumn entwine in the sunlit groves of Quel'Thalas.",
+    "atmosphereDescription": "Luminous cello arpeggios, shimmering elven harps, golden leaves drifting in soft sunlight.",
+    "artwork": "/artwork/elwynn-forest.jpg",
+    "thumbnail": "/artwork/elwynn-forest.jpg",
+    "artworkFilter": "hue-rotate(-26deg) saturate(1.22) brightness(1.02)",
+    "particlePreset": "leaves",
+    "theme": {
+      "primary": "#e39b49",
+      "secondary": "#8c332b",
+      "accent": "#ffe08a",
+      "glow": "rgba(227, 155, 73, 0.42)",
+      "vignette": "rgba(22, 10, 8, 0.74)"
+    },
+    "tracks": [
+      {
+        "id": "eversong-everness",
+        "title": "Eversong Woods — Eternal Autumn & Cello Strings",
+        "subtitle": "One of Azeroth's most beloved tranquil elven soundscapes",
+        "youtubeId": "FU_yNE2MMOU",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Poetic & Graceful",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["blood-elf", "cello", "autumn", "study", "tbc"]
+      }
+    ]
+  },
+  {
+    "id": "azuremyst-isle",
+    "slug": "azuremyst-isle",
+    "name": "Azuremyst Isle",
+    "expansionId": "tbc",
+    "categoryId": "special-ambience",
+    "region": "Kalimdor",
+    "faction": "Alliance",
+    "levelRange": "1–10",
+    "featuredInExplore": false,
+    "summary": "Misty violet-tinted evergreen shores dotted with glowing Draenei crystals and soft coastal rainfall.",
+    "loreQuote": "Where crystal shards of the Exodar cast gentle violet light through silver island mist.",
+    "atmosphereDescription": "Soft island rainfall, crystalline harp notes, and contemplative ethereal vocals.",
+    "artwork": "/artwork/terokkar-forest.jpg",
+    "thumbnail": "/artwork/terokkar-forest.jpg",
+    "artworkFilter": "hue-rotate(18deg) saturate(1.15)",
+    "particlePreset": "rain",
+    "theme": {
+      "primary": "#7d8ef2",
+      "secondary": "#313c7d",
+      "accent": "#c4ccff",
+      "glow": "rgba(125, 142, 242, 0.36)",
+      "vignette": "rgba(10, 12, 26, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "azuremyst-rain-meisio",
+        "title": "Azuremyst Isle — Crystal Rain & Misty Pines",
+        "subtitle": "Soothing rainfall ambience paired with ethereal Draenei melodies",
+        "youtubeId": "-QysCrPhB8k",
+        "categoryId": "special-ambience",
+        "durationSeconds": 7200,
+        "mood": "Tranquil & Rainy",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["rain", "draenei", "crystals", "sleep", "special"]
+      }
+    ]
+  },
+  {
+    "id": "netherstorm",
+    "slug": "netherstorm",
+    "name": "Netherstorm",
+    "expansionId": "tbc",
+    "categoryId": "special-ambience",
+    "region": "Outland",
+    "faction": "Contested",
+    "levelRange": "67–70",
+    "featuredInExplore": false,
+    "summary": "Shattered violet islands adrift in the Twisting Nether, illuminated by crackling arcane lightning and floating eco-domes.",
+    "loreQuote": "At the edge of reality, mana forges hum beneath a swirling violet cosmic tempest.",
+    "atmosphereDescription": "Cosmic synth drones, distant arcane thunder, and otherworldly crystalline echoes.",
+    "artwork": "/artwork/dalaran.jpg",
+    "thumbnail": "/artwork/dalaran.jpg",
+    "artworkFilter": "hue-rotate(24deg) saturate(1.3) brightness(0.88)",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#b46ef0",
+      "secondary": "#4c2278",
+      "accent": "#f0abfc",
+      "glow": "rgba(180, 110, 240, 0.40)",
+      "vignette": "rgba(14, 7, 24, 0.84)"
+    },
+    "tracks": [
+      {
+        "id": "netherstorm-meisio",
+        "title": "Netherstorm — Twisting Nether & Eco-Domes",
+        "subtitle": "Cosmic Outland ambience for deep focus and late-night listening",
+        "youtubeId": "Qm3mjyo-3hI",
+        "categoryId": "special-ambience",
+        "durationSeconds": 7200,
+        "mood": "Cosmic & Hypnotic",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["cosmic", "arcane", "outland", "space", "tbc"]
+      }
+    ]
+  },
+  {
+    "id": "shattrath-city",
+    "slug": "shattrath-city",
+    "name": "Shattrath City",
+    "expansionId": "tbc",
+    "categoryId": "cities",
+    "region": "Terokkar Forest, Outland",
+    "faction": "Sanctuary",
+    "featuredInExplore": false,
+    "summary": "The radiant sanctuary of the Naaru, where Aldor and Scryer tiers overlook the shimmering Terrace of Light.",
+    "loreQuote": "Walk in the Light, traveler — within Shattrath's ancient domes, all factions find peace.",
+    "atmosphereDescription": "Celestial Naaru chimes, gentle choral swells, and calm sanctuary fountains.",
+    "artwork": "/artwork/terokkar-forest.jpg",
+    "thumbnail": "/artwork/terokkar-forest.jpg",
+    "artworkFilter": "brightness(1.06) hue-rotate(-10deg) saturate(1.05)",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#e8c476",
+      "secondary": "#5c4d7a",
+      "accent": "#fff1bd",
+      "glow": "rgba(232, 196, 118, 0.38)",
+      "vignette": "rgba(14, 12, 22, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "shattrath-city-ambience",
+        "title": "Shattrath City — Terrace of Light Sanctuary",
+        "subtitle": "Celestial Naaru resonance and serene Outland capital atmosphere",
+        "youtubeId": "OKfvfR67LjM",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Sacred & Peaceful",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["city", "sanctuary", "naaru", "tbc"]
+      }
+    ]
+  },
+  {
+    "id": "coilfang-reservoir",
+    "slug": "coilfang-reservoir",
+    "name": "Coilfang Reservoir",
+    "expansionId": "tbc",
+    "categoryId": "dungeons",
+    "region": "Zangarmarsh, Outland",
+    "faction": "Contested",
+    "levelRange": "62–70",
+    "featuredInExplore": false,
+    "summary": "Submerged naga pumping chambers beneath Serpent Lake—housing The Slave Pens, The Underbog, and The Steamvault.",
+    "loreQuote": "Dive beneath the turquoise waters of Serpent Lake into luminous subterranean fungal vaults.",
+    "atmosphereDescription": "Submerged cavern reverberations, rushing water turbines, and deep oceanic synth tones.",
+    "artwork": "/artwork/zangarmarsh.jpg",
+    "thumbnail": "/artwork/zangarmarsh.jpg",
+    "artworkFilter": "brightness(0.76) contrast(1.16) saturate(1.18)",
+    "particlePreset": "spores",
+    "theme": {
+      "primary": "#26a6c9",
+      "secondary": "#103e54",
+      "accent": "#70e8f5",
+      "glow": "rgba(38, 166, 201, 0.36)",
+      "vignette": "rgba(4, 14, 22, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "coilfang-underbog",
+        "title": "Coilfang Reservoir — The Underbog & Submerged Vaults",
+        "subtitle": "Bioluminescent cavern dungeon ambience from beneath Zangarmarsh",
+        "youtubeId": "bClkks53ry4",
+        "categoryId": "dungeons",
+        "durationSeconds": 7200,
+        "mood": "Deep & Enigmatic",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["dungeon", "underbog", "naga", "tbc"]
+      }
+    ]
+  },
+  {
+    "id": "karazhan",
+    "slug": "karazhan",
+    "name": "Karazhan",
+    "expansionId": "tbc",
+    "categoryId": "raids",
+    "region": "Deadwind Pass, Eastern Kingdoms",
+    "faction": "Contested",
+    "levelRange": "70 (10-Player Raid)",
+    "featuredInExplore": true,
+    "exploreOrder": 11,
+    "summary": "Medivh's towering haunted spire of ghostly ballrooms, arcane libraries, chess chambers, and starlit observatories.",
+    "loreQuote": "Welcome, honored guests, to the eternal masquerade of the Ivory Tower.",
+    "atmosphereDescription": "Haunting harpsichords, baroque strings, ghostly whispers, and mystical arcane resonance.",
+    "artwork": "/artwork/duskwood.jpg",
+    "thumbnail": "/artwork/duskwood.jpg",
+    "artworkFilter": "hue-rotate(38deg) saturate(1.3) contrast(1.1)",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#a374e8",
+      "secondary": "#3c2066",
+      "accent": "#e3c578",
+      "glow": "rgba(163, 116, 232, 0.42)",
+      "vignette": "rgba(12, 7, 22, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "karazhan-meisio",
+        "title": "Karazhan — Grand Ballroom, Opera & Spire",
+        "subtitle": "Iconic baroque harpsichord and haunted tower ambience",
+        "youtubeId": "DCPCNvcicOY",
+        "categoryId": "raids",
+        "durationSeconds": 7200,
+        "mood": "Baroque & Haunted",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["raid", "harpsichord", "gothic", "medivh", "tbc"]
+      },
+      {
+        "id": "karazhan-ost",
+        "title": "Karazhan — Complete Tower Musical Suite",
+        "subtitle": "Pure orchestral and harpsichord movements from the Burning Crusade",
+        "youtubeId": "J2HrxTkqs_M",
+        "categoryId": "raids",
+        "durationSeconds": 1080,
+        "mood": "Mysterious & Ornate",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "raid", "baroque", "tbc"]
+      }
+    ]
+  },
+  {
+    "id": "black-temple",
+    "slug": "black-temple",
+    "name": "Black Temple",
+    "expansionId": "tbc",
+    "categoryId": "raids",
+    "region": "Shadowmoon Valley, Outland",
+    "faction": "Contested",
+    "levelRange": "70 (25-Player Raid)",
+    "featuredInExplore": false,
+    "summary": "Once the sacred Temple of Karabor, now the imposing emerald-lit citadel where Illidan Stormrage watches over Outland.",
+    "loreQuote": "Look upon the shattered skies of Shadowmoon Valley — the Betrayer awaits atop the temple summit.",
+    "atmosphereDescription": "Dramatic minor-key strings, brooding choirs, distant fel storms, and tragic grandeur.",
+    "artwork": "/artwork/molten-core.jpg",
+    "thumbnail": "/artwork/molten-core.jpg",
+    "artworkFilter": "hue-rotate(105deg) saturate(1.15) brightness(0.78)",
+    "particlePreset": "spores",
+    "theme": {
+      "primary": "#47d17a",
+      "secondary": "#164d2d",
+      "accent": "#a6f7c2",
+      "glow": "rgba(71, 209, 122, 0.38)",
+      "vignette": "rgba(6, 16, 10, 0.86)"
+    },
+    "tracks": [
+      {
+        "id": "black-temple-everness",
+        "title": "Black Temple — Sanctuary of Shadows & Summit",
+        "subtitle": "Epic brooding orchestral score and Shadowmoon storm ambience",
+        "youtubeId": "n3MCruu35Og",
+        "categoryId": "raids",
+        "durationSeconds": 3600,
+        "mood": "Epic & Tragic",
+        "composer": "Russell Brower & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["raid", "illidan", "outland", "tbc", "epic"]
+      },
+      {
+        "id": "black-temple-meisio",
+        "title": "The Black Temple — Complete Citadel Ambience",
+        "subtitle": "Full journey through Karabor's shadowy courtyards and halls",
+        "youtubeId": "KfozYc01v7E",
+        "categoryId": "raids",
+        "durationSeconds": 7200,
+        "mood": "Dark & Monumental",
+        "composer": "Russell Brower & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["raid", "karabor", "shadowmoon", "tbc"]
+      }
+    ]
+  }
+]

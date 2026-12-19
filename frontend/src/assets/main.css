@@ -1,0 +1,435 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   WoWRadio Expansion Theme System
+   - Default: World of Warcraft Classic (2004) — Hearthstone Bronze & Gold
+   - tbc:     The Burning Crusade (2007) — Dark Portal Obsidian & Fel Emerald
+   - wotlk:   Wrath of the Lich King (2008) — Saronite Steel & Frostmourne Ice
+   ========================================================================== */
+
+:root,
+[data-theme="classic"] {
+  --wow-bg: #0a0907;
+  --wow-surface-950: #110d09;
+  --wow-surface-900: #181410;
+  --wow-surface-850: #211c16;
+  --wow-surface-800: #2a231b;
+  --wow-surface-track: #3a2f22;
+
+  --wow-border: #b48a44;
+  --wow-border-strong: #c4984a;
+  --wow-border-dim: #6b4c24;
+
+  --wow-accent: #d6aa4e;
+  --wow-accent-mid: #e5ba5c;
+  --wow-accent-light: #f0cf80;
+  --wow-accent-bright: #ffe8a6;
+  --wow-accent-dark: #9f7536;
+
+  --wow-text-bright: #fff4d8;
+  --wow-text-heading: #f7e7c4;
+  --wow-text: #ede3cf;
+  --wow-text-soft: #d9c7a7;
+  --wow-text-muted: #b6a68b;
+  --wow-text-dim: #9c8b70;
+  --wow-text-faint: #78664d;
+
+  --wow-btn-text: #160e05;
+  --wow-btn-from: #e5ba5c;
+  --wow-btn-via: #b47e2b;
+  --wow-btn-to: #865919;
+  --wow-btn-from-hover: #f3cd75;
+  --wow-btn-via-hover: #c99034;
+  --wow-btn-to-hover: #9a6920;
+  --wow-btn-border: #f7df9c;
+
+  --wow-panel-top: rgba(28, 23, 18, 0.94);
+  --wow-panel-bottom: rgba(15, 12, 9, 0.97);
+  --wow-glass-top: rgba(21, 17, 13, 0.78);
+  --wow-glass-bottom: rgba(12, 10, 8, 0.88);
+  --wow-card-top: rgba(35, 28, 20, 0.92);
+  --wow-card-bottom: rgba(18, 14, 10, 0.96);
+  --wow-stone-top: rgba(44, 36, 27, 0.92);
+  --wow-stone-bottom: rgba(23, 18, 13, 0.96);
+  --wow-stone-top-hover: rgba(59, 48, 35, 0.95);
+  --wow-stone-bottom-hover: rgba(30, 24, 17, 0.98);
+
+  --wow-glow-soft: rgba(214, 170, 78, 0.08);
+  --wow-glow: rgba(214, 170, 78, 0.35);
+  --wow-glow-strong: rgba(235, 185, 84, 0.55);
+  --wow-secondary-glow: rgba(139, 94, 43, 0.11);
+  --wow-inset-light: rgba(255, 226, 160, 0.15);
+
+  --wow-scroll-track: #0e0c09;
+  --wow-scroll-from: #5e4422;
+  --wow-scroll-to: #3d2c16;
+  --wow-scroll-hover-from: #9f7536;
+  --wow-scroll-hover-to: #6b4c24;
+}
+
+[data-theme="tbc"] {
+  --wow-bg: #060a08;
+  --wow-surface-950: #08100d;
+  --wow-surface-900: #0d1713;
+  --wow-surface-850: #12211b;
+  --wow-surface-800: #182b23;
+  --wow-surface-track: #1f362c;
+
+  --wow-border: #2f8f69;
+  --wow-border-strong: #3cb886;
+  --wow-border-dim: #1d5740;
+
+  --wow-accent: #2cd488;
+  --wow-accent-mid: #4ae39d;
+  --wow-accent-light: #7ef5bd;
+  --wow-accent-bright: #c9ffe5;
+  --wow-accent-dark: #1d8a59;
+
+  --wow-text-bright: #ecfff5;
+  --wow-text-heading: #d9f7e8;
+  --wow-text: #d0ebe0;
+  --wow-text-soft: #b2d4c4;
+  --wow-text-muted: #8cb3a1;
+  --wow-text-dim: #6f9484;
+  --wow-text-faint: #4d6e60;
+
+  --wow-btn-text: #04170e;
+  --wow-btn-from: #5cf2a9;
+  --wow-btn-via: #24b371;
+  --wow-btn-to: #147348;
+  --wow-btn-from-hover: #7effbf;
+  --wow-btn-via-hover: #32c982;
+  --wow-btn-to-hover: #1a8c58;
+  --wow-btn-border: #a8ffd5;
+
+  --wow-panel-top: rgba(13, 24, 19, 0.94);
+  --wow-panel-bottom: rgba(7, 13, 10, 0.97);
+  --wow-glass-top: rgba(11, 21, 17, 0.78);
+  --wow-glass-bottom: rgba(6, 12, 10, 0.88);
+  --wow-card-top: rgba(17, 31, 25, 0.92);
+  --wow-card-bottom: rgba(9, 17, 14, 0.96);
+  --wow-stone-top: rgba(21, 38, 30, 0.92);
+  --wow-stone-bottom: rgba(11, 21, 17, 0.96);
+  --wow-stone-top-hover: rgba(29, 52, 41, 0.95);
+  --wow-stone-bottom-hover: rgba(15, 29, 23, 0.98);
+
+  --wow-glow-soft: rgba(44, 212, 136, 0.09);
+  --wow-glow: rgba(44, 212, 136, 0.34);
+  --wow-glow-strong: rgba(74, 227, 157, 0.55);
+  --wow-secondary-glow: rgba(147, 51, 234, 0.14);
+  --wow-inset-light: rgba(158, 255, 210, 0.16);
+
+  --wow-scroll-track: #070d0a;
+  --wow-scroll-from: #225e46;
+  --wow-scroll-to: #143b2c;
+  --wow-scroll-hover-from: #35946d;
+  --wow-scroll-hover-to: #206147;
+}
+
+[data-theme="wotlk"] {
+  --wow-bg: #06090f;
+  --wow-surface-950: #090e17;
+  --wow-surface-900: #0d1522;
+  --wow-surface-850: #131f31;
+  --wow-surface-800: #192940;
+  --wow-surface-track: #22354f;
+
+  --wow-border: #3f78b0;
+  --wow-border-strong: #589ad6;
+  --wow-border-dim: #24486b;
+
+  --wow-accent: #52b0f5;
+  --wow-accent-mid: #74c4ff;
+  --wow-accent-light: #a6dbff;
+  --wow-accent-bright: #dff2ff;
+  --wow-accent-dark: #2c72ad;
+
+  --wow-text-bright: #f0f8ff;
+  --wow-text-heading: #dceeff;
+  --wow-text: #d4e4f5;
+  --wow-text-soft: #b3cce3;
+  --wow-text-muted: #8eaac7;
+  --wow-text-dim: #708ca8;
+  --wow-text-faint: #4d647d;
+
+  --wow-btn-text: #04111f;
+  --wow-btn-from: #8fd4ff;
+  --wow-btn-via: #3e96db;
+  --wow-btn-to: #1e578c;
+  --wow-btn-from-hover: #b3e2ff;
+  --wow-btn-via-hover: #52a8eb;
+  --wow-btn-to-hover: #286ba6;
+  --wow-btn-border: #ccebff;
+
+  --wow-panel-top: rgba(14, 22, 36, 0.94);
+  --wow-panel-bottom: rgba(8, 12, 20, 0.97);
+  --wow-glass-top: rgba(12, 19, 31, 0.78);
+  --wow-glass-bottom: rgba(7, 11, 18, 0.88);
+  --wow-card-top: rgba(18, 29, 46, 0.92);
+  --wow-card-bottom: rgba(10, 16, 26, 0.96);
+  --wow-stone-top: rgba(23, 36, 56, 0.92);
+  --wow-stone-bottom: rgba(12, 19, 31, 0.96);
+  --wow-stone-top-hover: rgba(31, 49, 74, 0.95);
+  --wow-stone-bottom-hover: rgba(16, 26, 42, 0.98);
+
+  --wow-glow-soft: rgba(82, 176, 245, 0.09);
+  --wow-glow: rgba(82, 176, 245, 0.36);
+  --wow-glow-strong: rgba(116, 196, 255, 0.56);
+  --wow-secondary-glow: rgba(148, 163, 184, 0.12);
+  --wow-inset-light: rgba(186, 228, 255, 0.18);
+
+  --wow-scroll-track: #070b12;
+  --wow-scroll-from: #274d73;
+  --wow-scroll-to: #17304a;
+  --wow-scroll-hover-from: #407bb5;
+  --wow-scroll-hover-to: #27517a;
+}
+
+@theme inline {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-ornate: "Cinzel Decorative", "Cinzel", Georgia, serif;
+  --font-lore: "Crimson Pro", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-wow-bg: var(--wow-bg);
+  --color-wow-surface-950: var(--wow-surface-950);
+  --color-wow-surface-900: var(--wow-surface-900);
+  --color-wow-surface-850: var(--wow-surface-850);
+  --color-wow-surface-800: var(--wow-surface-800);
+  --color-wow-surface-track: var(--wow-surface-track);
+
+  --color-wow-border: var(--wow-border);
+  --color-wow-border-strong: var(--wow-border-strong);
+  --color-wow-border-dim: var(--wow-border-dim);
+
+  --color-wow-accent: var(--wow-accent);
+  --color-wow-accent-mid: var(--wow-accent-mid);
+  --color-wow-accent-light: var(--wow-accent-light);
+  --color-wow-accent-bright: var(--wow-accent-bright);
+  --color-wow-accent-dark: var(--wow-accent-dark);
+
+  --color-wow-text-bright: var(--wow-text-bright);
+  --color-wow-text-heading: var(--wow-text-heading);
+  --color-wow-text: var(--wow-text);
+  --color-wow-text-soft: var(--wow-text-soft);
+  --color-wow-text-muted: var(--wow-text-muted);
+  --color-wow-text-dim: var(--wow-text-dim);
+  --color-wow-text-faint: var(--wow-text-faint);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--wow-bg);
+    color: var(--wow-text);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--wow-accent) 38%, transparent);
+    color: var(--wow-text-bright);
+  }
+
+  /* Custom dark-fantasy scrollbars */
+  ::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--wow-scroll-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--wow-scroll-from) 0%, var(--wow-scroll-to) 100%);
+    border-radius: 9999px;
+    border: 2px solid var(--wow-scroll-track);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, var(--wow-scroll-hover-from) 0%, var(--wow-scroll-hover-to) 100%);
+  }
+}
+
+/* Carved stone & metallic fantasy surfaces (reactive to active expansion theme) */
+.wow-panel {
+  background:
+    radial-gradient(circle at top center, var(--wow-glow-soft), transparent 60%),
+    linear-gradient(180deg, var(--wow-panel-top) 0%, var(--wow-panel-bottom) 100%);
+  border: 1px solid color-mix(in srgb, var(--wow-border) 36%, transparent);
+  box-shadow:
+    inset 0 1px 0 var(--wow-inset-light),
+    inset 0 0 28px rgba(0, 0, 0, 0.55),
+    0 18px 42px rgba(0, 0, 0, 0.65);
+  transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.wow-panel-glass {
+  background:
+    radial-gradient(circle at top, var(--wow-glow-soft), transparent 65%),
+    linear-gradient(180deg, var(--wow-glass-top) 0%, var(--wow-glass-bottom) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid color-mix(in srgb, var(--wow-border-strong) 34%, transparent);
+  box-shadow:
+    inset 0 1px 0 var(--wow-inset-light),
+    0 14px 36px rgba(0, 0, 0, 0.6);
+  transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.wow-parchment-card {
+  background:
+    radial-gradient(circle at 15% 10%, var(--wow-glow-soft), transparent 55%),
+    linear-gradient(155deg, var(--wow-card-top) 0%, var(--wow-card-bottom) 100%);
+  border: 1px solid color-mix(in srgb, var(--wow-border) 32%, transparent);
+  box-shadow:
+    inset 0 1px 0 var(--wow-inset-light),
+    0 10px 28px rgba(0, 0, 0, 0.55);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.3s ease, background 0.35s ease;
+}
+
+.wow-parchment-card:hover {
+  border-color: color-mix(in srgb, var(--wow-accent-light) 65%, transparent);
+  box-shadow:
+    inset 0 1px 0 var(--wow-inset-light),
+    0 16px 40px rgba(0, 0, 0, 0.72),
+    0 0 24px color-mix(in srgb, var(--wow-accent) 20%, transparent);
+}
+
+.wow-gold-button {
+  background: linear-gradient(180deg, var(--wow-btn-from) 0%, var(--wow-btn-via) 52%, var(--wow-btn-to) 100%);
+  color: var(--wow-btn-text);
+  border: 1px solid var(--wow-btn-border);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.45),
+    0 6px 24px var(--wow-glow);
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wow-gold-button:hover {
+  background: linear-gradient(180deg, var(--wow-btn-from-hover) 0%, var(--wow-btn-via-hover) 52%, var(--wow-btn-to-hover) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 8px 30px var(--wow-glow-strong);
+  transform: translateY(-1px);
+}
+
+.wow-gold-button:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+.wow-stone-button {
+  background: linear-gradient(180deg, var(--wow-stone-top) 0%, var(--wow-stone-bottom) 100%);
+  color: var(--wow-text);
+  border: 1px solid color-mix(in srgb, var(--wow-border) 44%, transparent);
+  box-shadow:
+    inset 0 1px 0 var(--wow-inset-light),
+    0 4px 14px rgba(0, 0, 0, 0.45);
+  transition: all 0.22s ease;
+}
+
+.wow-stone-button:hover {
+  border-color: color-mix(in srgb, var(--wow-accent-light) 75%, transparent);
+  color: var(--wow-text-bright);
+  background: linear-gradient(180deg, var(--wow-stone-top-hover) 0%, var(--wow-stone-bottom-hover) 100%);
+}
+
+.wow-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--wow-accent) 48%, transparent) 50%, transparent 100%);
+}
+
+.wow-text-gold {
+  background: linear-gradient(180deg, var(--wow-text-bright) 0%, var(--wow-accent-mid) 52%, var(--wow-accent-dark) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle Ken Burns ambient drift for Explore Mode landscapes */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 42s ease-in-out infinite;
+}
+
+/* Playing sound wave bars */
+@keyframes soundBar {
+  0%, 100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-sound-bar-1 {
+  animation: soundBar 0.85s ease-in-out infinite;
+}
+.animate-sound-bar-2 {
+  animation: soundBar 0.65s ease-in-out 0.15s infinite;
+}
+.animate-sound-bar-3 {
+  animation: soundBar 0.95s ease-in-out 0.3s infinite;
+}
+
+/* Soft page & artwork crossfade transitions */
+.page-fade-enter-active,
+.page-fade-leave-active {
+  transition: opacity 0.32s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.page-fade-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.page-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+.artwork-crossfade-enter-active,
+.artwork-crossfade-leave-active {
+  transition: opacity 1.1s ease-in-out;
+}
+.artwork-crossfade-enter-from,
+.artwork-crossfade-leave-to {
+  opacity: 0;
+}
+
+/* Custom themed metallic range slider */
+input[type="range"].wow-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].wow-range::-webkit-slider-runnable-track {
+  height: 5px;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--wow-border) 28%, transparent);
+}
+input[type="range"].wow-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  margin-top: -4px;
+  background: radial-gradient(circle at 35% 35%, var(--wow-text-bright), var(--wow-accent) 70%, var(--wow-accent-dark));
+  border: 1px solid var(--wow-btn-border);
+  box-shadow: 0 0 10px var(--wow-glow-strong);
+  transition: transform 0.15s ease, background 0.35s ease;
+}
+input[type="range"].wow-range:hover::-webkit-slider-thumb {
+  transform: scale(1.18);
+}
