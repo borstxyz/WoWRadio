@@ -54,10 +54,10 @@ function playFavoriteTracks(shuffled = false): void {
       <div v-if="favoriteTracks.length > 0" class="flex flex-wrap items-center gap-3">
         <button
           type="button"
-          class="inline-flex items-center gap-2 px-5 py-3 rounded-xl wow-gold-button font-display text-xs uppercase tracking-widest font-bold cursor-pointer"
+          class="inline-flex items-center gap-3 px-5 py-3 rounded-md wow-hero-button font-sans text-sm font-bold tracking-wide cursor-pointer"
           @click="playFavoriteTracks(false)"
         >
-          <Play class="w-4 h-4 fill-current" />
+          <Play class="w-4 h-4 fill-current shrink-0" />
           <span>Play Favorites</span>
         </button>
         <button
@@ -89,7 +89,7 @@ function playFavoriteTracks(shuffled = false): void {
       <div class="mt-6 flex flex-wrap justify-center gap-3">
         <RouterLink
           to="/"
-          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl wow-gold-button font-display text-xs uppercase tracking-widest font-bold"
+          class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-md wow-hero-button font-sans text-sm font-bold tracking-wide"
         >
           <Compass class="w-4 h-4" />
           <span>Explore Azeroth</span>

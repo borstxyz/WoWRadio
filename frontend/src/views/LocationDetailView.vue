@@ -107,7 +107,7 @@ function openInExploreMode(): void {
       </p>
       <RouterLink
         to="/zones"
-        class="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl wow-gold-button font-display text-xs uppercase tracking-widest font-bold"
+        class="mt-6 inline-flex items-center gap-2.5 px-5 py-2.5 rounded-md wow-hero-button font-sans text-sm font-bold tracking-wide"
       >
         <ArrowLeft class="w-4 h-4" />
         Browse Zones
@@ -180,11 +180,11 @@ function openInExploreMode(): void {
           <div class="mt-7 flex flex-wrap items-center gap-3">
             <button
               type="button"
-              class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl wow-gold-button font-display text-xs uppercase tracking-[0.16em] font-bold cursor-pointer"
+              class="inline-flex items-center gap-3 px-5 py-3 rounded-md wow-hero-button font-sans text-sm font-bold tracking-wide cursor-pointer"
               @click="handlePlayAll(false)"
             >
-              <Pause v-if="isPlayingHere" class="w-4 h-4 fill-current" />
-              <Play v-else class="w-4 h-4 fill-current ml-0.5" />
+              <Pause v-if="isPlayingHere" class="w-4 h-4 fill-current shrink-0" />
+              <Play v-else class="w-4 h-4 fill-current ml-0.5 shrink-0" />
               <span>{{ isPlayingHere ? 'Pause' : `Play ${location.name}` }}</span>
             </button>
 

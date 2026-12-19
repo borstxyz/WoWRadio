@@ -84,10 +84,10 @@ function playCategoryRadio(shuffled = false): void {
       <div class="flex flex-wrap items-center gap-3">
         <button
           type="button"
-          class="inline-flex items-center gap-2 px-5 py-3 rounded-xl wow-gold-button font-display text-xs uppercase tracking-widest font-bold cursor-pointer"
+          class="inline-flex items-center gap-3 px-5 py-3 rounded-md wow-hero-button font-sans text-sm font-bold tracking-wide cursor-pointer"
           @click="playCategoryRadio(false)"
         >
-          <Play class="w-4 h-4 fill-current" />
+          <Play class="w-4 h-4 fill-current shrink-0" />
           <span>Play All {{ title }}</span>
         </button>
         <button

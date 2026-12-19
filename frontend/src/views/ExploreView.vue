@@ -244,11 +244,11 @@ function syncToNowPlaying(): void {
             <div class="flex flex-wrap items-center gap-2.5 pt-1">
               <button
                 type="button"
-                class="inline-flex items-center gap-2.5 px-6 py-3 rounded-md wow-gold-button font-display text-sm uppercase tracking-[0.14em] font-bold cursor-pointer"
+                class="inline-flex items-center gap-3 px-5 py-3 rounded-md wow-hero-button font-sans text-sm font-bold tracking-wide cursor-pointer"
                 @click="handleHeroPlay"
               >
-                <Pause v-if="isCurrentLocationPlaying" class="w-4 h-4 fill-current" />
-                <Play v-else class="w-4 h-4 fill-current ml-0.5" />
+                <Pause v-if="isCurrentLocationPlaying" class="w-4 h-4 fill-current shrink-0" />
+                <Play v-else class="w-4 h-4 fill-current ml-0.5 shrink-0" />
                 <span>
                   {{ isCurrentLocationPlaying ? 'Pause Ambience' : `Listen to ${activeLocation.name}` }}
                 </span>
