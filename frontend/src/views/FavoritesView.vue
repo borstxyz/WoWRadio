@@ -35,7 +35,7 @@ function playFavoriteTracks(shuffled = false): void {
 </script>
 
 <template>
-  <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-8 sm:py-12 pb-36 space-y-12">
+  <section class="max-w-[1600px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-36 space-y-12">
     <!-- Header -->
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
       <div class="max-w-2xl">

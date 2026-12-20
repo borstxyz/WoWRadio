@@ -33,7 +33,7 @@ function playExpansionRadio(e: MouseEvent, expId: ExpansionId): void {
 </script>
 
 <template>
-  <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-8 sm:py-12 pb-36">
+  <section class="max-w-[1600px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-36">
     <!-- Header -->
     <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-10">
       <div class="max-w-3xl">

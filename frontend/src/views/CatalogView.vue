@@ -66,7 +66,7 @@ function playCategoryRadio(shuffled = false): void {
 </script>
 
 <template>
-  <section class="max-w-[1600px] mx-auto px-4 sm:px-6 py-8 sm:py-12 pb-36">
+  <section class="max-w-[1600px] mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-36">
     <!-- Page Header -->
     <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
       <div class="max-w-2xl">
