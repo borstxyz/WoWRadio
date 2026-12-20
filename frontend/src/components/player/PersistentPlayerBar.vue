@@ -5,12 +5,12 @@ import {
   AlertCircle,
   Check,
   Heart,
-  Link2,
   Loader2,
   Pause,
   Play,
   Repeat,
   Repeat1,
+  Share2,
   Shuffle,
   SkipBack,
   SkipForward,
@@ -150,19 +150,18 @@ function handleQuickStart(): void {
                 </p>
                 <button
                   type="button"
-                  class="p-1 rounded-full hover:bg-white/5 transition-colors shrink-0 cursor-pointer"
-                  :class="copied ? 'text-emerald-400' : 'text-wow-text-dim hover:text-wow-accent-light'"
-                  :title="
+                  class="md:hidden inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-display border transition-colors shrink-0 cursor-pointer"
+                  :class="
                     copied
-                      ? 'Share link copied!'
-                      : playerStore.currentTime > 15
-                        ? `Copy share link at ${formatDuration(playerStore.currentTime)}`
-                        : 'Copy short share link'
+                      ? 'border-emerald-500/70 bg-emerald-500/20 text-emerald-200'
+                      : 'border-wow-border/55 bg-black/45 text-wow-accent-light hover:border-wow-accent-mid'
                   "
+                  :title="copied ? 'Share link copied!' : 'Copy short share link'"
                   @click="handleShareCurrent"
                 >
-                  <Check v-if="copied" class="w-3.5 h-3.5" />
-                  <Link2 v-else class="w-3.5 h-3.5" />
+                  <Check v-if="copied" class="w-3 h-3" />
+                  <Share2 v-else class="w-3 h-3" />
+                  <span>{{ copied ? 'Copied' : 'Share' }}</span>
                 </button>
                 <button
                   type="button"
@@ -295,11 +294,34 @@ function handleQuickStart(): void {
           </div>
         </div>
 
-        <!-- Right: Volume & Official YouTube Stream Viewer Toggle -->
-        <div class="hidden md:flex items-center justify-end gap-3">
-            <button
-              type="button"
-              class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs border transition-colors cursor-pointer"
+        <!-- Right: Share, Volume & Official YouTube Stream Viewer Toggle -->
+        <div class="hidden md:flex items-center justify-end gap-2.5">
+          <button
+            v-if="playerStore.currentTrack"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs border transition-colors cursor-pointer shrink-0"
+            :class="
+              copied
+                ? 'border-emerald-500/70 bg-emerald-500/20 text-emerald-200'
+                : 'border-wow-border/55 bg-black/45 text-wow-accent-light hover:text-wow-accent-bright hover:border-wow-accent-mid hover:bg-wow-accent/15'
+            "
+            :title="
+              copied
+                ? 'Short share link copied!'
+                : playerStore.currentTime > 15
+                  ? `Copy share link at ${formatDuration(playerStore.currentTime)}`
+                  : 'Copy short share link'
+            "
+            @click="handleShareCurrent"
+          >
+            <Check v-if="copied" class="w-3.5 h-3.5" />
+            <Share2 v-else class="w-3.5 h-3.5" />
+            <span class="font-display tracking-wide">{{ copied ? 'Copied!' : 'Share' }}</span>
+          </button>
+
+          <button
+            type="button"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs border transition-colors cursor-pointer shrink-0"
               :class="
                 playerStore.showYouTubePanel
                   ? 'border-wow-accent-mid bg-wow-accent/20 text-wow-accent-bright'

@@ -1,12 +1,13 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue';
+import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { useRoute, useRouter, RouterLink } from 'vue-router';
-import { ArrowLeft, Compass, Heart, Pause, Play, Shuffle, Sparkles } from 'lucide-vue-next';
+import { ArrowLeft, Check, Compass, Heart, Pause, Play, Share2, Shuffle, Sparkles } from 'lucide-vue-next';
 import { useContentStore } from '@/stores/content';
 import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
 import { useExploreStore } from '@/stores/explore';
 import type { CategoryId } from '@/types';
+import { buildShortShareUrl, copyShareUrl } from '@/utils/share';
 import ParticleCanvas from '@/components/explore/ParticleCanvas.vue';
 import ExpansionBadge from '@/components/common/ExpansionBadge.vue';
 import CategoryTabs from '@/components/common/CategoryTabs.vue';
@@ -75,6 +76,31 @@ const isPlayingHere = computed(
 const isFavorite = computed(() =>
   location.value ? favoritesStore.isLocationFavorite(location.value.slug) : false,
 );
+
+const shareCopied = ref(false);
+let shareTimer: number | null = null;
+
+async function handleShareLocation(): Promise<void> {
+  if (!location.value) return;
+  const activeHere =
+    playerStore.currentTrack?.locationSlug === location.value.slug
+      ? playerStore.currentTrack
+      : null;
+  const target = activeHere ?? allTracks.value[0];
+  if (!target) return;
+  const startAt = activeHere ? playerStore.currentTime : undefined;
+  const ok = await copyShareUrl(buildShortShareUrl(target.id, startAt));
+  if (!ok) return;
+  shareCopied.value = true;
+  if (shareTimer !== null) window.clearTimeout(shareTimer);
+  shareTimer = window.setTimeout(() => {
+    shareCopied.value = false;
+  }, 2000);
+}
+
+onBeforeUnmount(() => {
+  if (shareTimer !== null) window.clearTimeout(shareTimer);
+});
 
 function handlePlayAll(shuffled = false): void {
   const list = filteredTracks.value.length ? filteredTracks.value : allTracks.value;
@@ -205,6 +231,22 @@ function openInExploreMode(): void {
             >
               <Heart class="w-4 h-4" :class="{ 'fill-current text-rose-500': isFavorite }" />
               <span>{{ isFavorite ? 'Favorited' : 'Save Location' }}</span>
+            </button>
+
+            <button
+              type="button"
+              class="inline-flex items-center gap-2 px-4 py-3.5 rounded-2xl font-display text-xs uppercase tracking-wider border transition-all cursor-pointer"
+              :class="
+                shareCopied
+                  ? 'border-emerald-500/70 bg-emerald-500/20 text-emerald-200'
+                  : 'wow-stone-button text-wow-accent-light hover:text-wow-accent-bright'
+              "
+              :title="shareCopied ? 'Short share link copied!' : 'Copy short share link for this zone'"
+              @click="handleShareLocation"
+            >
+              <Check v-if="shareCopied" class="w-4 h-4" />
+              <Share2 v-else class="w-4 h-4 text-wow-accent" />
+              <span>{{ shareCopied ? 'Link Copied!' : 'Share' }}</span>
             </button>
 
             <button

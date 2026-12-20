@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref } from 'vue';
 import { RouterLink } from 'vue-router';
-import { Check, Heart, Link2, Pause, Play, Sparkles } from 'lucide-vue-next';
+import { Check, Heart, Pause, Play, Share2, Sparkles } from 'lucide-vue-next';
 import type { EnrichedTrack } from '@/types';
 import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
@@ -146,13 +146,19 @@ onBeforeUnmount(() => {
       </span>
       <button
         type="button"
-        class="p-1.5 rounded-full hover:bg-white/5 transition-colors cursor-pointer"
-        :class="copied ? 'text-emerald-400' : 'text-wow-text-faint hover:text-wow-accent-light'"
+        class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-display tracking-wide border transition-all cursor-pointer"
+        :class="
+          copied
+            ? 'border-emerald-500/70 bg-emerald-500/20 text-emerald-200'
+            : 'border-wow-border/55 bg-black/50 text-wow-accent-light hover:border-wow-accent-mid hover:bg-wow-accent/15 hover:text-wow-accent-bright'
+        "
         :title="copied ? 'Share link copied!' : 'Copy short share link'"
+        :aria-label="copied ? 'Share link copied' : `Share ${track.title}`"
         @click.stop="handleShare"
       >
-        <Check v-if="copied" class="w-4 h-4" />
-        <Link2 v-else class="w-4 h-4" />
+        <Check v-if="copied" class="w-3.5 h-3.5 shrink-0" />
+        <Share2 v-else class="w-3.5 h-3.5 shrink-0" />
+        <span class="hidden sm:inline">{{ copied ? 'Copied!' : 'Share' }}</span>
       </button>
       <button
         type="button"
