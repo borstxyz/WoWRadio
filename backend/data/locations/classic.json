@@ -696,5 +696,254 @@
         "tags": ["classic", "hour", "inn", "nostalgia"]
       }
     ]
+  },
+  {
+    "id": "teldrassil",
+    "slug": "teldrassil",
+    "name": "Teldrassil",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Kalimdor",
+    "faction": "Alliance",
+    "levelRange": "1–10",
+    "featuredInExplore": true,
+    "exploreOrder": 13,
+    "summary": "The colossal violet-canopied World Tree rising from northern Kalimdor's mists, sheltering Shadowglen and the moonlit temples of Darnassus.",
+    "loreQuote": "Beneath the silver boughs of the World Tree, ancient harps whisper through violet twilight.",
+    "atmosphereDescription": "Ethereal night elf harps, soft woodland chimes, drifting wisps, and moonlit forest stillness.",
+    "artwork": "/artwork/teldrassil.jpg",
+    "thumbnail": "/artwork/teldrassil.jpg",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#a78bfa",
+      "secondary": "#3f2e6b",
+      "accent": "#ddd6fe",
+      "glow": "rgba(167, 139, 250, 0.38)",
+      "vignette": "rgba(14, 10, 26, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "teldrassil-everness",
+        "title": "Teldrassil — Moonlit Boughs & Shadowglen",
+        "subtitle": "Tranquil Classic Night Elf zone music & forest ambience",
+        "youtubeId": "EoGnKRL5nAA",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3670,
+        "mood": "Dreamy & Ethereal",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["night-elf", "forest", "moonlight", "classic", "peaceful"]
+      },
+      {
+        "id": "teldrassil-ambient-worlds",
+        "title": "Teldrassil — 3 Hours of Peaceful Fantasy Forests",
+        "subtitle": "Extended sanctuary ambience beneath the World Tree",
+        "youtubeId": "7NkYQfDwr4s",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 10801,
+        "mood": "Serene & Mystical",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["world-tree", "relaxing", "study", "3-hours", "classic"]
+      },
+      {
+        "id": "teldrassil-relax",
+        "title": "Teldrassil — Darnassus Twilight Hour",
+        "subtitle": "Calming harp motifs and nocturnal woodland breeze",
+        "youtubeId": "_2UmFhzertQ",
+        "categoryId": "special-ambience",
+        "durationSeconds": 3601,
+        "mood": "Restorative & Quiet",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["sleep", "harp", "darnassus", "special"]
+      }
+    ]
+  },
+  {
+    "id": "ashenvale",
+    "slug": "ashenvale",
+    "name": "Ashenvale",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Kalimdor",
+    "faction": "Contested",
+    "levelRange": "18–30",
+    "featuredInExplore": true,
+    "exploreOrder": 14,
+    "summary": "An ancient emerald-and-teal wilderness of silver elven ruins, glowing ferns, rushing rivers, and timeless twilight magic.",
+    "loreQuote": "Every moss-grown stone along the river remembers the Vigil of the ancients.",
+    "atmosphereDescription": "Shimmering harp arpeggios, haunting twilight flutes, forest rivers, and glowing cyan wisps.",
+    "artwork": "/artwork/ashenvale.jpg",
+    "thumbnail": "/artwork/ashenvale.jpg",
+    "particlePreset": "spores",
+    "theme": {
+      "primary": "#4fd1b5",
+      "secondary": "#1c4d4a",
+      "accent": "#b8f7e8",
+      "glow": "rgba(79, 209, 181, 0.36)",
+      "vignette": "rgba(6, 16, 18, 0.82)"
+    },
+    "tracks": [
+      {
+        "id": "ashenvale-ambient-worlds",
+        "title": "Ashenvale — Mystical Forest Sounds (3 Hours)",
+        "subtitle": "Deep twilight woodland ambience from Astranaar to Silverwind",
+        "youtubeId": "g8zst3r2cIc",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 10811,
+        "mood": "Enchanted & Tranquil",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["forest", "twilight", "night-elf", "3-hours", "classic"]
+      },
+      {
+        "id": "ashenvale-meisio",
+        "title": "Ashenvale — Classic Ruins & Riverbank",
+        "subtitle": "Authentic Vanilla Kalimdor score with gentle night wildlife",
+        "youtubeId": "leqouyOl8Vs",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Nostalgic & Mystical",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["vanilla", "kalimdor", "river", "ambient"]
+      },
+      {
+        "id": "ashenvale-enchanted",
+        "title": "Ashenvale — Enchanted Forest Atmosphere",
+        "subtitle": "Peaceful exploration across misty cyan woodlands",
+        "youtubeId": "Lild7kjAchQ",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3195,
+        "mood": "Calm & Meditative",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": true,
+        "tags": ["study", "peaceful", "classic", "focus"]
+      }
+    ]
+  },
+  {
+    "id": "tanaris",
+    "slug": "tanaris",
+    "name": "Tanaris",
+    "expansionId": "classic",
+    "categoryId": "zones-landscapes",
+    "region": "Kalimdor",
+    "faction": "Contested",
+    "levelRange": "40–50",
+    "featuredInExplore": false,
+    "summary": "Sun-bleached golden dunes stretching toward Steamwheedle Port, ancient Zul'Farrak walls, and the mysterious Caverns of Time.",
+    "loreQuote": "Where the desert wind erases every footprint save the hourglass at the canyon's heart.",
+    "atmosphereDescription": "Warm howling desert winds, exotic Middle-Eastern oud motifs, distant sandstorms, and shimmering heat.",
+    "artwork": "/artwork/tanaris.jpg",
+    "thumbnail": "/artwork/tanaris.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#e3aa54",
+      "secondary": "#7d4f20",
+      "accent": "#fce0a2",
+      "glow": "rgba(227, 170, 84, 0.38)",
+      "vignette": "rgba(22, 14, 7, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "tanaris-everness",
+        "title": "Tanaris & Zul'Farrak — Golden Dunes & Ruins",
+        "subtitle": "Classic desert soundtrack with soft wind and canyon ambience",
+        "youtubeId": "ydrfcDTLS0Y",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Sunlit & Mysterious",
+        "composer": "Jason Hayes & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["desert", "gadgetzan", "zulfarrak", "classic", "kalimdor"]
+      },
+      {
+        "id": "tanaris-meisio",
+        "title": "Vanilla Tanaris — Shifting Sands Hour",
+        "subtitle": "Extended desert frontier ambience from Gadgetzan to Caverns of Time",
+        "youtubeId": "YTnLxsYOj8w",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Warm & Solitary",
+        "composer": "Jason Hayes & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["vanilla", "sand", "relaxing", "classic"]
+      },
+      {
+        "id": "tanaris-ost",
+        "title": "Tanaris — Original Classic Theme",
+        "subtitle": "Pure desert orchestral motif from the original soundtrack",
+        "youtubeId": "S1qEZ7uw0iw",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 202,
+        "mood": "Evocative & Exotic",
+        "composer": "Jason Hayes",
+        "isAmbientLoop": false,
+        "tags": ["ost", "desert", "classic"]
+      }
+    ]
+  },
+  {
+    "id": "thunder-bluff",
+    "slug": "thunder-bluff",
+    "name": "Thunder Bluff",
+    "expansionId": "classic",
+    "categoryId": "cities",
+    "region": "Mulgore, Kalimdor",
+    "faction": "Horde",
+    "featuredInExplore": false,
+    "summary": "The serene high-mesa capital of the Tauren, suspended above Mulgore's emerald plains with carved totems and warm sunset fires.",
+    "loreQuote": "High above the green plains of Mulgore, the wind carries the peaceful song of the Earth Mother.",
+    "atmosphereDescription": "Gentle tribal flutes, creaking rope bridges, distant wind turbines, and warm crackling campfires.",
+    "artwork": "/artwork/thunder-bluff.jpg",
+    "thumbnail": "/artwork/thunder-bluff.jpg",
+    "particlePreset": "leaves",
+    "theme": {
+      "primary": "#d98948",
+      "secondary": "#4f6b3e",
+      "accent": "#f7cfa0",
+      "glow": "rgba(217, 137, 72, 0.36)",
+      "vignette": "rgba(18, 12, 8, 0.76)"
+    },
+    "tracks": [
+      {
+        "id": "thunder-bluff-everness",
+        "title": "Thunder Bluff — Mesa Winds & Mulgore Plains",
+        "subtitle": "Peaceful Tauren capital music and warm canyon breeze",
+        "youtubeId": "VRE1WjivRaU",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Peaceful & Grounded",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["city", "horde", "tauren", "mulgore", "classic"]
+      },
+      {
+        "id": "thunder-bluff-meisio",
+        "title": "Vanilla Thunder Bluff — Sunset Over the High Rise",
+        "subtitle": "Classic Horde capital ambience with soft drums and wind",
+        "youtubeId": "E0n9HV1rYOk",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Warm & Nostalgic",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["vanilla", "sunset", "flute", "capital"]
+      },
+      {
+        "id": "thunder-bluff-daynight",
+        "title": "Thunder Bluff — 3-Hour Day & Night Cycle",
+        "subtitle": "Extended sky-high sanctuary ambience from dawn to starlight",
+        "youtubeId": "8LVuxbNkIsI",
+        "categoryId": "cities",
+        "durationSeconds": 10800,
+        "mood": "Serene & Expansive",
+        "composer": "Tracy W. Bush",
+        "isAmbientLoop": true,
+        "tags": ["3-hours", "day-night", "study", "horde"]
+      }
+    ]
   }
 ]

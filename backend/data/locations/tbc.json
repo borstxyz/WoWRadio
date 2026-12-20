@@ -448,5 +448,253 @@
         "tags": ["raid", "karabor", "shadowmoon", "tbc"]
       }
     ]
+  },
+  {
+    "id": "hellfire-peninsula",
+    "slug": "hellfire-peninsula",
+    "name": "Hellfire Peninsula",
+    "expansionId": "tbc",
+    "categoryId": "zones-landscapes",
+    "region": "Outland",
+    "faction": "Contested",
+    "levelRange": "58–63",
+    "featuredInExplore": true,
+    "exploreOrder": 15,
+    "summary": "The shattered crimson gateway to Outland, dominated by the blazing Dark Portal, jagged canyon spires, and fractured cosmic skies.",
+    "loreQuote": "Step through the Dark Portal and feel the dry alien wind of a broken world.",
+    "atmosphereDescription": "Brooding acoustic guitars, howling canyon winds, distant fel storms, and haunting Outland pads.",
+    "artwork": "/artwork/hellfire-peninsula.jpg",
+    "thumbnail": "/artwork/hellfire-peninsula.jpg",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#e06038",
+      "secondary": "#5c2018",
+      "accent": "#6ce38a",
+      "glow": "rgba(224, 96, 56, 0.40)",
+      "vignette": "rgba(20, 8, 8, 0.84)"
+    },
+    "tracks": [
+      {
+        "id": "hellfire-game-vibes",
+        "title": "Hellfire Peninsula — Beyond the Dark Portal",
+        "subtitle": "Iconic Burning Crusade wasteland music & wind ambience",
+        "youtubeId": "StAXb72YTUY",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3755,
+        "mood": "Desolate & Epic",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["outland", "dark-portal", "tbc", "crimson", "wasteland"]
+      },
+      {
+        "id": "hellfire-memories",
+        "title": "Hellfire Peninsula — Faded Memories of Outland",
+        "subtitle": "Melancholic evening journey across shattered red canyons",
+        "youtubeId": "t0rIB8OpiTI",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Nostalgic & Brooding",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["nostalgia", "tbc", "ambient", "focus"]
+      },
+      {
+        "id": "hellfire-ost",
+        "title": "Hellfire Peninsula — Original Theme Suite",
+        "subtitle": "Classic Outland guitar and ambient synthesizer cues",
+        "youtubeId": "K8gkiaytcB0",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 519,
+        "mood": "Stark & Atmospheric",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": false,
+        "tags": ["ost", "tbc", "outland"]
+      }
+    ]
+  },
+  {
+    "id": "silvermoon-city",
+    "slug": "silvermoon-city",
+    "name": "Silvermoon City",
+    "expansionId": "tbc",
+    "categoryId": "cities",
+    "region": "Quel'Thalas, Eastern Kingdoms",
+    "faction": "Horde",
+    "featuredInExplore": false,
+    "summary": "The opulent crimson-and-gold capital of the blood elves, filled with gilded spires, floating arcane crystals, and sunlit courtyards.",
+    "loreQuote": "Remember the Sunwell — beneath crimson arches, graceful cellos echo across ivory stone.",
+    "atmosphereDescription": "Luminous solo cello, serene elven choirs, gentle courtyard fountains, and warm autumn breezes.",
+    "artwork": "/artwork/silvermoon-city.jpg",
+    "thumbnail": "/artwork/silvermoon-city.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#d9504a",
+      "secondary": "#6e1b1f",
+      "accent": "#f5d384",
+      "glow": "rgba(217, 80, 74, 0.38)",
+      "vignette": "rgba(22, 9, 10, 0.78)"
+    },
+    "tracks": [
+      {
+        "id": "silvermoon-everness",
+        "title": "Silvermoon City — Crimson Spires & Courtyards",
+        "subtitle": "Regal blood elf capital score blended with warm city ambience",
+        "youtubeId": "bSwzMgZqcR4",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Regal & Graceful",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["city", "horde", "blood-elf", "tbc", "cello"]
+      },
+      {
+        "id": "silvermoon-meisio",
+        "title": "Silvermoon City — Burning Crusade Sanctuary Hour",
+        "subtitle": "Peaceful stroll along the Royal Exchange and Walk of Elders",
+        "youtubeId": "sKqmWCYaCdg",
+        "categoryId": "cities",
+        "durationSeconds": 3600,
+        "mood": "Opulent & Tranquil",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["tbc", "capital", "study", "ambient"]
+      },
+      {
+        "id": "silvermoon-cozy",
+        "title": "Silvermoon City — 2 Hours of Peaceful TBC Ambience",
+        "subtitle": "Uninterrupted golden-autumn elven atmosphere for deep focus",
+        "youtubeId": "dYo4MuQN0Nk",
+        "categoryId": "cities",
+        "durationSeconds": 7201,
+        "mood": "Warm & Soothing",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["2-hours", "cozy", "tbc", "relaxing"]
+      }
+    ]
+  },
+  {
+    "id": "shadowmoon-valley",
+    "slug": "shadowmoon-valley",
+    "name": "Shadowmoon Valley",
+    "expansionId": "tbc",
+    "categoryId": "zones-landscapes",
+    "region": "Outland",
+    "faction": "Contested",
+    "levelRange": "67–70",
+    "featuredInExplore": false,
+    "summary": "A brooding volcanic realm of emerald fel rivers, the towering Hand of Gul'dan, and shadowed ruins under stormy jade skies.",
+    "loreQuote": "Where the sky burns emerald above obsidian ash, the broken heart of Draenor still smolders.",
+    "atmosphereDescription": "Deep ambient drones, distant volcanic rumbles, somber brass, and haunting twilight strings.",
+    "artwork": "/artwork/shadowmoon-valley.jpg",
+    "thumbnail": "/artwork/shadowmoon-valley.jpg",
+    "particlePreset": "embers",
+    "theme": {
+      "primary": "#47d17a",
+      "secondary": "#1c382c",
+      "accent": "#98f5be",
+      "glow": "rgba(71, 209, 122, 0.36)",
+      "vignette": "rgba(8, 16, 14, 0.88)"
+    },
+    "tracks": [
+      {
+        "id": "shadowmoon-everness",
+        "title": "Shadowmoon Valley — Hand of Gul'dan & Fel Skies",
+        "subtitle": "Dark Outland volcanic frontier music and storm ambience",
+        "youtubeId": "P3r_6wUHYIY",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Dark & Atmospheric",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["outland", "tbc", "fel", "volcano", "dark"]
+      },
+      {
+        "id": "shadowmoon-game-vibes",
+        "title": "Shadowmoon Valley — Obsidian Horizon",
+        "subtitle": "Immersive late-night ambient journey across Outland",
+        "youtubeId": "9vtwZholjVc",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3620,
+        "mood": "Moody & Hypnotic",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": true,
+        "tags": ["tbc", "outland", "focus", "night"]
+      },
+      {
+        "id": "shadowmoon-suite",
+        "title": "Shadowmoon Valley — Outland Soundtrack Suite",
+        "subtitle": "Curated atmospheric soundscape of Shadowmoon's ruins",
+        "youtubeId": "gdTRLlHD2fY",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 1024,
+        "mood": "Somber & Vast",
+        "composer": "Matt Uelmen",
+        "isAmbientLoop": false,
+        "tags": ["ost", "tbc", "ambient"]
+      }
+    ]
+  },
+  {
+    "id": "sunwell-plateau",
+    "slug": "sunwell-plateau",
+    "name": "Sunwell Plateau",
+    "expansionId": "tbc",
+    "categoryId": "raids",
+    "region": "Isle of Quel'Danas",
+    "faction": "Contested",
+    "levelRange": "70 (25-Player Raid)",
+    "featuredInExplore": false,
+    "summary": "The luminous island sanctuary of white marble and golden light where the legendary Sunwell blazes above turquoise seas.",
+    "loreQuote": "Let the Sunwell shine once more — golden light pours across the marble terraces of Quel'Danas.",
+    "atmosphereDescription": "Soaring sacred choirs, radiant brass fanfares, coastal breeze, and crystalline arcane resonance.",
+    "artwork": "/artwork/sunwell-plateau.jpg",
+    "thumbnail": "/artwork/sunwell-plateau.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#f2c65e",
+      "secondary": "#8c3c27",
+      "accent": "#fff4cc",
+      "glow": "rgba(242, 198, 94, 0.42)",
+      "vignette": "rgba(18, 12, 8, 0.76)"
+    },
+    "tracks": [
+      {
+        "id": "sunwell-everness",
+        "title": "Sunwell Plateau & Magister's Terrace — Golden Dawn",
+        "subtitle": "Majestic Isle of Quel'Danas raid score and coastal ambience",
+        "youtubeId": "BBaNoOsKaEM",
+        "categoryId": "raids",
+        "durationSeconds": 3601,
+        "mood": "Radiant & Heroic",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["raid", "sunwell", "queldanas", "tbc", "choir"]
+      },
+      {
+        "id": "sunwell-general-ost",
+        "title": "Sunwell Plateau — Sanctum & Courtyards Theme",
+        "subtitle": "Original Burning Crusade finale orchestral movement",
+        "youtubeId": "fBcmJHrLGuU",
+        "categoryId": "raids",
+        "durationSeconds": 579,
+        "mood": "Grandiose & Sacred",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "raid", "tbc"]
+      },
+      {
+        "id": "sunwell-well-ost",
+        "title": "Sunwell Plateau — The Sanctum Well",
+        "subtitle": "Ethereal golden choral suite of the restored Sunwell",
+        "youtubeId": "xmADWppsoUQ",
+        "categoryId": "raids",
+        "durationSeconds": 463,
+        "mood": "Luminous & Moving",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "choir", "tbc"]
+      }
+    ]
   }
 ]

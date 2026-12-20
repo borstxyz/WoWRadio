@@ -467,5 +467,255 @@
         "tags": ["winter", "brass", "northrend", "special", "wotlk"]
       }
     ]
+  },
+  {
+    "id": "sholazar-basin",
+    "slug": "sholazar-basin",
+    "name": "Sholazar Basin",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "76–78",
+    "featuredInExplore": true,
+    "exploreOrder": 16,
+    "summary": "A lush tropical oasis cradled inside Northrend's frozen peaks, kept eternally warm by humming Titan pillars and sunlit waterfalls.",
+    "loreQuote": "Where emerald jungle rivers steam beneath glowing Titan pylons ringed by glacier walls.",
+    "atmosphereDescription": "Warm acoustic flutes, cascading jungle waterfalls, vibrant wildlife, and subtle crystalline hums.",
+    "artwork": "/artwork/sholazar-basin.jpg",
+    "thumbnail": "/artwork/sholazar-basin.jpg",
+    "particlePreset": "sunbeams",
+    "theme": {
+      "primary": "#4bc47d",
+      "secondary": "#1d5c4c",
+      "accent": "#b6f5d0",
+      "glow": "rgba(75, 196, 125, 0.38)",
+      "vignette": "rgba(6, 18, 14, 0.76)"
+    },
+    "tracks": [
+      {
+        "id": "sholazar-official",
+        "title": "Sholazar Basin — Jungle Oasis & Titan Pillars",
+        "subtitle": "Official-style Northrend rainforest music & waterfall ambience",
+        "youtubeId": "E-zeMV45FZQ",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 2737,
+        "mood": "Lush & Adventurous",
+        "composer": "Glenn Stafford & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["jungle", "oasis", "titans", "northrend", "wotlk"]
+      },
+      {
+        "id": "sholazar-game-vibes",
+        "title": "Sholazar Basin — River's Heart Ambience",
+        "subtitle": "Warm tropical sanctuary nestled in the frozen north",
+        "youtubeId": "BrXxxGPKAKU",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 4027,
+        "mood": "Vibrant & Relaxing",
+        "composer": "Glenn Stafford & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["waterfall", "peaceful", "wotlk", "study"]
+      },
+      {
+        "id": "sholazar-astral",
+        "title": "Sholazar Basin — 2 Hours of Emerald Valley",
+        "subtitle": "Extended Northrend jungle exploration soundscape",
+        "youtubeId": "JzTx12EBPM0",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 7199,
+        "mood": "Refreshing & Calm",
+        "composer": "Glenn Stafford & Derek Duke",
+        "isAmbientLoop": true,
+        "tags": ["2-hours", "nature", "wotlk", "ambient"]
+      }
+    ]
+  },
+  {
+    "id": "dragonblight",
+    "slug": "dragonblight",
+    "name": "Dragonblight",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "71–75",
+    "featuredInExplore": false,
+    "summary": "A vast pale expanse of ancient dragon bonefields converging upon the soaring alabaster spire of Wyrmrest Temple.",
+    "loreQuote": "All dragons come to die beneath the silent shadow of Wyrmrest Temple.",
+    "atmosphereDescription": "Solemn sweeping brass, biting arctic winds, mournful choirs, and ancient mythic stillness.",
+    "artwork": "/artwork/dragonblight.jpg",
+    "thumbnail": "/artwork/dragonblight.jpg",
+    "particlePreset": "snow",
+    "theme": {
+      "primary": "#90b8d8",
+      "secondary": "#33485c",
+      "accent": "#f0d8a8",
+      "glow": "rgba(144, 184, 216, 0.36)",
+      "vignette": "rgba(8, 12, 20, 0.82)"
+    },
+    "tracks": [
+      {
+        "id": "dragonblight-everness",
+        "title": "Dragonblight — Wyrmrest Temple & Frozen Bonefields",
+        "subtitle": "Solemn Northrend snowfield music & howling arctic wind",
+        "youtubeId": "DTwwIKU82xE",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3600,
+        "mood": "Solemn & Mythic",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["snow", "dragons", "wyrmrest", "northrend", "wotlk"]
+      },
+      {
+        "id": "dragonblight-game-vibes",
+        "title": "Dragonblight — Endless Pale Horizon",
+        "subtitle": "Meditative icy wasteland ambience for focus and rest",
+        "youtubeId": "gTqEMdNoJaQ",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3708,
+        "mood": "Melancholic & Vast",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["winter", "ambient", "wotlk", "focus"]
+      },
+      {
+        "id": "dragonblight-ost",
+        "title": "Dragonblight — Wrath of the Lich King Theme",
+        "subtitle": "Pure orchestral suite of Northrend's dragon graveyard",
+        "youtubeId": "EXK3h5LBlMs",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 691,
+        "mood": "Poignant & Noble",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "wotlk", "orchestral"]
+      }
+    ]
+  },
+  {
+    "id": "borean-tundra",
+    "slug": "borean-tundra",
+    "name": "Borean Tundra",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "68–72",
+    "featuredInExplore": false,
+    "summary": "Windswept sub-arctic plains, steaming geysers, and the towering crystalline spire of Coldarra rising against twilight skies.",
+    "loreQuote": "Where the icy tide meets the steaming geysers beneath the arcane rings of the Nexus.",
+    "atmosphereDescription": "Crisp Nordic winds, shimmering cello & harp phrases, distant coastal surf, and subtle arcane chimes.",
+    "artwork": "/artwork/borean-tundra.jpg",
+    "thumbnail": "/artwork/borean-tundra.jpg",
+    "particlePreset": "frost",
+    "theme": {
+      "primary": "#58a8e3",
+      "secondary": "#2a455e",
+      "accent": "#c8e6ff",
+      "glow": "rgba(88, 168, 227, 0.36)",
+      "vignette": "rgba(7, 12, 22, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "borean-everness",
+        "title": "Borean Tundra — Coldarra & Arctic Frontier",
+        "subtitle": "Expansive Northrend tundra score with crisp wind ambience",
+        "youtubeId": "Lu1yIzqpUR4",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3601,
+        "mood": "Crisp & Adventurous",
+        "composer": "Jason Hayes & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["tundra", "coldarra", "northrend", "wotlk", "frost"]
+      },
+      {
+        "id": "borean-meisio",
+        "title": "Borean Tundra — Geysers & Twilight Shores",
+        "subtitle": "Atmospheric Wrath of the Lich King starting zone journey",
+        "youtubeId": "Q9xd4RFmWgM",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3620,
+        "mood": "Nostalgic & Rugged",
+        "composer": "Jason Hayes & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["wotlk", "coastal", "ambient", "study"]
+      },
+      {
+        "id": "borean-game-vibes",
+        "title": "Borean Tundra — Valiance Keep to Amber Ledge",
+        "subtitle": "Immersive hour of sub-arctic exploration soundscapes",
+        "youtubeId": "EnMYwiv3hu4",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 3654,
+        "mood": "Calm & Expansive",
+        "composer": "Jason Hayes & Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["northrend", "relax", "wotlk"]
+      }
+    ]
+  },
+  {
+    "id": "crystalsong-forest",
+    "slug": "crystalsong-forest",
+    "name": "Crystalsong Forest",
+    "expansionId": "wotlk",
+    "categoryId": "zones-landscapes",
+    "region": "Northrend",
+    "faction": "Contested",
+    "levelRange": "77–80",
+    "featuredInExplore": true,
+    "exploreOrder": 17,
+    "summary": "A silent enchanted woodland where every bough and leaf has turned to shimmering lavender and icy-blue crystal beneath Dalaran.",
+    "loreQuote": "Listen closely — when the frost breeze passes, the crystal canopy sings in delicate chords.",
+    "atmosphereDescription": "Crystalline celesta bells, shimmering ethereal pads, soft sparkling snow, and dreamlike stillness.",
+    "artwork": "/artwork/crystalsong-forest.jpg",
+    "thumbnail": "/artwork/crystalsong-forest.jpg",
+    "particlePreset": "arcane",
+    "theme": {
+      "primary": "#a88df5",
+      "secondary": "#3b3c7a",
+      "accent": "#e0f2fe",
+      "glow": "rgba(168, 141, 245, 0.42)",
+      "vignette": "rgba(9, 10, 26, 0.80)"
+    },
+    "tracks": [
+      {
+        "id": "crystalsong-3h",
+        "title": "Crystalsong Forest — 3 Hours of Shimmering Stillness",
+        "subtitle": "Dreamy crystalline woodland ambience beneath the Violet Citadel",
+        "youtubeId": "BnNIj_hco-k",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 10800,
+        "mood": "Dreamy & Crystalline",
+        "composer": "Russell Brower",
+        "isAmbientLoop": true,
+        "tags": ["crystal", "arcane", "sleep", "3-hours", "wotlk"]
+      },
+      {
+        "id": "crystalsong-ambience",
+        "title": "Crystalsong Forest — Singing Canopy Suite",
+        "subtitle": "Delicate icy chimes and enchanted Northrend twilight",
+        "youtubeId": "63od4XFnsV8",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 506,
+        "mood": "Ethereal & Fragile",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "crystal", "wotlk", "northrend"]
+      },
+      {
+        "id": "crystalsong-ost",
+        "title": "Crystalsong Forest — Pure Musical Theme",
+        "subtitle": "Original Wrath of the Lich King crystalline score",
+        "youtubeId": "ufyQo5-UcvE",
+        "categoryId": "zones-landscapes",
+        "durationSeconds": 456,
+        "mood": "Magical & Serene",
+        "composer": "Russell Brower",
+        "isAmbientLoop": false,
+        "tags": ["ost", "arcane", "wotlk"]
+      }
+    ]
   }
 ]
