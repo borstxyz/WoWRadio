@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, onBeforeUnmount, ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import {
   AlertCircle,
+  Check,
   Heart,
+  Link2,
   Loader2,
   Pause,
   Play,
@@ -20,6 +22,7 @@ import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
 import { useContentStore } from '@/stores/content';
 import { formatDuration, toThumbUrl } from '@/utils/format';
+import { buildShortShareUrl, copyShareUrl } from '@/utils/share';
 
 const playerStore = usePlayerStore();
 const favoritesStore = useFavoritesStore();
@@ -32,6 +35,25 @@ const totalDuration = computed(
 const isFavorite = computed(() =>
   playerStore.currentTrack ? favoritesStore.isTrackFavorite(playerStore.currentTrack.id) : false,
 );
+
+const copied = ref(false);
+let copiedTimer: number | null = null;
+
+async function handleShareCurrent(): Promise<void> {
+  if (!playerStore.currentTrack) return;
+  const url = buildShortShareUrl(playerStore.currentTrack.id, playerStore.currentTime);
+  const ok = await copyShareUrl(url);
+  if (!ok) return;
+  copied.value = true;
+  if (copiedTimer !== null) window.clearTimeout(copiedTimer);
+  copiedTimer = window.setTimeout(() => {
+    copied.value = false;
+  }, 2000);
+}
+
+onBeforeUnmount(() => {
+  if (copiedTimer !== null) window.clearTimeout(copiedTimer);
+});
 
 function handleSeek(event: Event): void {
   const input = event.target as HTMLInputElement;
@@ -126,6 +148,22 @@ function handleQuickStart(): void {
                 >
                   {{ playerStore.currentTrack.title }}
                 </p>
+                <button
+                  type="button"
+                  class="p-1 rounded-full hover:bg-white/5 transition-colors shrink-0 cursor-pointer"
+                  :class="copied ? 'text-emerald-400' : 'text-wow-text-dim hover:text-wow-accent-light'"
+                  :title="
+                    copied
+                      ? 'Share link copied!'
+                      : playerStore.currentTime > 15
+                        ? `Copy share link at ${formatDuration(playerStore.currentTime)}`
+                        : 'Copy short share link'
+                  "
+                  @click="handleShareCurrent"
+                >
+                  <Check v-if="copied" class="w-3.5 h-3.5" />
+                  <Link2 v-else class="w-3.5 h-3.5" />
+                </button>
                 <button
                   type="button"
                   class="p-1 rounded-full hover:bg-white/5 transition-colors shrink-0 cursor-pointer"

@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, onBeforeUnmount, ref } from 'vue';
 import { RouterLink } from 'vue-router';
-import { Heart, Pause, Play, Sparkles } from 'lucide-vue-next';
+import { Check, Heart, Link2, Pause, Play, Sparkles } from 'lucide-vue-next';
 import type { EnrichedTrack } from '@/types';
 import { usePlayerStore } from '@/stores/player';
 import { useFavoritesStore } from '@/stores/favorites';
 import { formatDuration, toThumbUrl } from '@/utils/format';
+import { buildShortShareUrl, copyShareUrl } from '@/utils/share';
 
 const props = withDefaults(
   defineProps<{
@@ -25,6 +26,8 @@ const favoritesStore = useFavoritesStore();
 const isCurrent = computed(() => playerStore.currentTrack?.id === props.track.id);
 const isPlayingThis = computed(() => isCurrent.value && playerStore.isPlaying);
 const isFavorite = computed(() => favoritesStore.isTrackFavorite(props.track.id));
+const copied = ref(false);
+let copiedTimer: number | null = null;
 
 function handlePlay(): void {
   if (isCurrent.value) {
@@ -33,6 +36,21 @@ function handlePlay(): void {
     playerStore.playTrack(props.track, props.queue ?? [props.track]);
   }
 }
+
+async function handleShare(): Promise<void> {
+  const url = buildShortShareUrl(props.track.id);
+  const ok = await copyShareUrl(url);
+  if (!ok) return;
+  copied.value = true;
+  if (copiedTimer !== null) window.clearTimeout(copiedTimer);
+  copiedTimer = window.setTimeout(() => {
+    copied.value = false;
+  }, 2000);
+}
+
+onBeforeUnmount(() => {
+  if (copiedTimer !== null) window.clearTimeout(copiedTimer);
+});
 </script>
 
 <template>
@@ -121,11 +139,21 @@ function handlePlay(): void {
       </span>
     </div>
 
-    <!-- Duration & Favorite -->
-    <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
-      <span class="text-xs font-mono text-wow-text-dim tabular-nums">
+    <!-- Duration, Share & Favorite -->
+    <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+      <span class="text-xs font-mono text-wow-text-dim tabular-nums mr-1">
         {{ formatDuration(track.durationSeconds) }}
       </span>
+      <button
+        type="button"
+        class="p-1.5 rounded-full hover:bg-white/5 transition-colors cursor-pointer"
+        :class="copied ? 'text-emerald-400' : 'text-wow-text-faint hover:text-wow-accent-light'"
+        :title="copied ? 'Share link copied!' : 'Copy short share link'"
+        @click.stop="handleShare"
+      >
+        <Check v-if="copied" class="w-4 h-4" />
+        <Link2 v-else class="w-4 h-4" />
+      </button>
       <button
         type="button"
         class="p-1.5 rounded-full hover:bg-white/5 transition-colors cursor-pointer"

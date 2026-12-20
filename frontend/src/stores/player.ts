@@ -29,6 +29,7 @@ export const usePlayerStore = defineStore('player', () => {
   let ytPlayer: YTPlayerInstance | null = null;
   let loadedYoutubeId: string | null = null;
   let pendingPlayYoutubeId: string | null = null;
+  let pendingStartSeconds = 0;
 
   const hasTrack = computed(() => currentTrack.value !== null);
   const progressPercent = computed(() => {
@@ -50,12 +51,16 @@ export const usePlayerStore = defineStore('player', () => {
 
     if (pendingPlayYoutubeId) {
       const id = pendingPlayYoutubeId;
+      const startAt = pendingStartSeconds;
       pendingPlayYoutubeId = null;
+      pendingStartSeconds = 0;
       loadedYoutubeId = id;
-      ytPlayer.loadVideoById(id, 0);
+      ytPlayer.loadVideoById(id, startAt);
     } else if (currentTrack.value && loadedYoutubeId !== currentTrack.value.youtubeId) {
       loadedYoutubeId = currentTrack.value.youtubeId;
-      ytPlayer.cueVideoById(currentTrack.value.youtubeId, 0);
+      const startAt = pendingStartSeconds;
+      pendingStartSeconds = 0;
+      ytPlayer.cueVideoById(currentTrack.value.youtubeId, startAt);
     }
   }
 
@@ -98,6 +103,7 @@ export const usePlayerStore = defineStore('player', () => {
 
     currentTime.value = 0;
     duration.value = track.durationSeconds;
+    pendingStartSeconds = 0;
     isBuffering.value = true;
 
     if (ytPlayer && isPlayerReady.value) {
@@ -111,6 +117,51 @@ export const usePlayerStore = defineStore('player', () => {
       }
     } else {
       pendingPlayYoutubeId = track.youtubeId;
+    }
+  }
+
+  /**
+   * Pre-select and optionally cue a track (e.g. from a /share/:code link) without
+   * triggering blocked browser autoplay.
+   */
+  function selectTrack(
+    track: EnrichedTrack,
+    trackQueue?: EnrichedTrack[],
+    startSeconds = 0,
+  ): void {
+    errorMessage.value = null;
+
+    if (trackQueue && trackQueue.length > 0) {
+      queue.value = [...trackQueue];
+      const idx = queue.value.findIndex((t) => t.id === track.id);
+      currentIndex.value = idx >= 0 ? idx : 0;
+    } else {
+      const existingIdx = queue.value.findIndex((t) => t.id === track.id);
+      if (existingIdx >= 0) {
+        currentIndex.value = existingIdx;
+      } else {
+        queue.value = [track];
+        currentIndex.value = 0;
+      }
+    }
+
+    const clampedStart =
+      Number.isFinite(startSeconds) && startSeconds > 0
+        ? Math.min(Math.floor(startSeconds), Math.max(0, track.durationSeconds - 1))
+        : 0;
+
+    isPlaying.value = false;
+    isBuffering.value = false;
+    currentTime.value = clampedStart;
+    duration.value = track.durationSeconds;
+    pendingStartSeconds = clampedStart;
+    pendingPlayYoutubeId = null;
+
+    if (ytPlayer && isPlayerReady.value) {
+      applyVolumeToPlayer();
+      loadedYoutubeId = track.youtubeId;
+      ytPlayer.cueVideoById(track.youtubeId, clampedStart);
+      pendingStartSeconds = 0;
     }
   }
 
@@ -274,6 +325,7 @@ export const usePlayerStore = defineStore('player', () => {
     attachPlayer,
     detachPlayer,
     playTrack,
+    selectTrack,
     togglePlay,
     nextTrack,
     prevTrack,

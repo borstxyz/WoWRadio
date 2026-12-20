@@ -5,6 +5,7 @@ import ExpansionDetailView from '@/views/ExpansionDetailView.vue';
 import CatalogView from '@/views/CatalogView.vue';
 import LocationDetailView from '@/views/LocationDetailView.vue';
 import FavoritesView from '@/views/FavoritesView.vue';
+import ShareRedirectView from '@/views/ShareRedirectView.vue';
 
 export const router = createRouter({
   history: createWebHistory(),
@@ -88,6 +89,12 @@ export const router = createRouter({
       name: 'location-detail',
       component: LocationDetailView,
       meta: { title: 'Location Archive — WoWRadio' },
+    },
+    {
+      path: '/share/:code',
+      name: 'share-track',
+      component: ShareRedirectView,
+      meta: { title: 'Opening Shared Ambience — WoWRadio' },
     },
     {
       path: '/favorites',
