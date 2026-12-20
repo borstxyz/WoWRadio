@@ -18,15 +18,36 @@ export function createApp() {
   app.use(
     helmet({
       crossOriginResourcePolicy: { policy: 'cross-origin' },
+      referrerPolicy: { policy: 'strict-origin-when-cross-origin' },
       contentSecurityPolicy: {
         directives: {
           defaultSrc: ["'self'"],
-          scriptSrc: ["'self'", "'unsafe-inline'", 'https://www.youtube.com', 'https://*.youtube.com'],
+          scriptSrc: [
+            "'self'",
+            "'unsafe-inline'",
+            'https://www.youtube.com',
+            'https://*.youtube.com',
+            'https://www.youtube-nocookie.com',
+            'https://*.youtube-nocookie.com',
+          ],
           styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
           fontSrc: ["'self'", 'https://fonts.gstatic.com'],
           imgSrc: ["'self'", 'data:', 'https:', 'http:'],
-          connectSrc: ["'self'", 'https://www.youtube.com', 'https://*.youtube.com', 'https://fonts.googleapis.com'],
-          frameSrc: ["'self'", 'https://www.youtube.com', 'https://*.youtube.com'],
+          connectSrc: [
+            "'self'",
+            'https://www.youtube.com',
+            'https://*.youtube.com',
+            'https://www.youtube-nocookie.com',
+            'https://*.youtube-nocookie.com',
+            'https://fonts.googleapis.com',
+          ],
+          frameSrc: [
+            "'self'",
+            'https://www.youtube.com',
+            'https://*.youtube.com',
+            'https://www.youtube-nocookie.com',
+            'https://*.youtube-nocookie.com',
+          ],
           objectSrc: ["'none'"],
           upgradeInsecureRequests: null,
         },
